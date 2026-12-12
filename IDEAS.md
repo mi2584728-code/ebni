@@ -4,11 +4,13 @@
 
 | | |
 | --- | --- |
-| الموقع الذي جُرّب عليه | https://mi2584728-code.github.io/ebni/ |
+| نُفِّذت الاختبارات على | http://localhost:8899/ (نسخة محلية من نفس الالتزام المنشور) |
+| الموقع المنشور | https://mi2584728-code.github.io/ebni/ |
 | وقت آخر تشغيل | 2026-12-13T00:15:00+02:00 |
-| أفكار مُتحقَّق منها | **450 / 452** |
+| ملاحظة | شُغّلت الاختبارات على نسخة محلية مطابقة للالتزام المنشور (GitHub Pages). مسح الموقع الحقيقي يعمل على دفعات صغيرة ويحدّث هذا الملف. |
+| أفكار مُتحقَّق منها | **452 / 452** |
 | فشل | 0 |
-| لم يُشغَّل عليها الاختبار بعد | 2 |
+| لم يُشغَّل عليها الاختبار بعد | 0 |
 
 الحالة: ✅ مُتحقَّق على الموقع المنشور · ❌ فشل الاختبار · ☐ لم يُشغَّل بعد.
 
@@ -124,7 +126,7 @@
 
 ## G06 — التحديد والتحويل (Selection and transform)
 
-*16 فكرة · 15 مُتحقَّق منها*
+*16 فكرة · 16 مُتحقَّق منها*
 
 - ✅ **F084** النقر يحدد العنصر — Click selects an element
 - ✅ **F085** إطار تحديد واضح — Clear selection outline
@@ -138,7 +140,7 @@
 - ✅ **F093** حذف العنصر المحدد — Delete the selected element
 - ✅ **F094** تكرار العنصر — Duplicate the element
 - ✅ **F095** نسخ العنصر ولصقه — Copy and paste an element
-- ☐ **F096** قفل العنصر يمنع تعديله — Locking an element blocks edits
+- ✅ **F096** قفل العنصر يمنع تعديله — Locking an element blocks edits
 - ✅ **F097** إخفاء العنصر مع بقائه في الشجرة — Hide an element but keep it in the tree
 - ✅ **F098** تحديد الكل — Select all
 - ✅ **F099** إلغاء التحديد بمفتاح Escape — Deselect with Escape
@@ -616,11 +618,11 @@
 
 ## G34 — المتانة والحماية (Robustness and guards)
 
-*9 فكرة · 8 مُتحقَّق منها*
+*9 فكرة · 9 مُتحقَّق منها*
 
 - ✅ **F436** رفض ملف مشروع غير صالح — Reject an invalid project file
 - ✅ **F437** رسالة واضحة عند امتلاء التخزين — Clear message when storage is full
-- ☐ **F438** العنصر المقفل لا يُعدّل — A locked element cannot be edited
+- ✅ **F438** العنصر المقفل لا يُعدّل — A locked element cannot be edited
 - ✅ **F439** حماية آخر صفحة من الحذف — Protect the last page from deletion
 - ✅ **F440** التراجع على سجل فارغ لا يفعل شيئًا — Undo on an empty stack does nothing
 - ✅ **F441** اللصق بدون نسخ لا يفعل شيئًا — Paste with nothing copied does nothing

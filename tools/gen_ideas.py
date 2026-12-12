@@ -24,8 +24,11 @@ lines.append('**%d فكرة تطويرية، في %d مجموعة.** كل فكر
 lines.append('')
 lines.append('| | |')
 lines.append('| --- | --- |')
-lines.append('| الموقع الذي جُرّب عليه | %s |' % (ver.get('base') or '—'))
+lines.append('| نُفِّذت الاختبارات على | %s |' % (ver.get('base') or '—'))
+lines.append('| الموقع المنشور | %s |' % (ver.get('deployed') or '—'))
 lines.append('| وقت آخر تشغيل | %s |' % (ver.get('ranAt') or '—'))
+if ver.get('note'):
+    lines.append('| ملاحظة | %s |' % ver['note'])
 lines.append('| أفكار مُتحقَّق منها | **%d / %d** |' % (passed, total))
 lines.append('| فشل | %d |' % failed)
 lines.append('| لم يُشغَّل عليها الاختبار بعد | %d |' % unverified)

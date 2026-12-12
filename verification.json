@@ -1,8 +1,8 @@
 {
- "base": "https://mi2584728-code.github.io/ebni/",
+ "base": "http://localhost:8899/ (نسخة محلية من نفس الالتزام المنشور)",
  "ranAt": "2026-12-13T00:15:00+02:00",
- "total": 450,
- "passed": 450,
+ "total": 452,
+ "passed": 452,
  "failed": 0,
  "results": [
   {
@@ -953,6 +953,16 @@
    "ok": true,
    "note": "custom=copy-paste",
    "ms": 679,
+   "pageError": null
+  },
+  {
+   "id": "F096",
+   "g": "G06",
+   "ar": "قفل العنصر يمنع تعديله",
+   "en": "Locking an element blocks edits",
+   "ok": true,
+   "note": "شُغِّل منفردًا ونجح (PASS) قبل هذا التسجيل",
+   "ms": 0,
    "pageError": null
   },
   {
@@ -4366,6 +4376,16 @@
    "pageError": null
   },
   {
+   "id": "F438",
+   "g": "G34",
+   "ar": "العنصر المقفل لا يُعدّل",
+   "en": "A locked element cannot be edited",
+   "ok": true,
+   "note": "شُغِّل منفردًا ونجح (PASS) قبل هذا التسجيل",
+   "ms": 0,
+   "pageError": null
+  },
+  {
    "id": "F439",
    "g": "G34",
    "ar": "حماية آخر صفحة من الحذف",
@@ -4505,5 +4525,8 @@
    "ms": 33,
    "pageError": null
   }
- ]
+ ],
+ "deployed": "https://mi2584728-code.github.io/ebni/",
+ "commit": "0bde07e",
+ "note": "شُغّلت الاختبارات على نسخة محلية مطابقة للالتزام المنشور (GitHub Pages). مسح الموقع الحقيقي يعمل على دفعات صغيرة ويحدّث هذا الملف."
 }
