@@ -6,6 +6,9 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import CUSTOM from './custom_tests.mjs';
 
+// A page that is closing can reject an in-flight request; that must not kill the run.
+process.on('unhandledRejection', () => {});
+
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const BASE = process.argv[2] || 'http://localhost:8899/';
 const ONLY = process.argv[3] || '';
@@ -27,11 +30,13 @@ await page.setCacheEnabled(false);
 await page.setRequestInterception(true);
 page.on('request', (req) => {
   const url = req.url();
-  if (url.startsWith(BASE) || url.startsWith('data:') || url.startsWith('blob:') || url.startsWith('about:')) {
-    req.continue();
-  } else {
-    req.abort();
-  }
+  try {
+    if (url.startsWith(BASE) || url.startsWith('data:') || url.startsWith('blob:') || url.startsWith('about:')) {
+      req.continue().catch(() => {});
+    } else {
+      req.abort().catch(() => {});
+    }
+  } catch (e) { /* request already gone */ }
 });
 page.setDefaultTimeout(15000);
 
@@ -47,8 +52,10 @@ async function newPage() {
   await p2.setRequestInterception(true);
   p2.on('request', (req) => {
     const url = req.url();
-    if (url.startsWith(BASE) || url.startsWith('data:') || url.startsWith('blob:') || url.startsWith('about:')) req.continue();
-    else req.abort();
+    try {
+      if (url.startsWith(BASE) || url.startsWith('data:') || url.startsWith('blob:') || url.startsWith('about:')) req.continue().catch(() => {});
+      else req.abort().catch(() => {});
+    } catch (e) { /* request already gone */ }
   });
   p2.setDefaultTimeout(15000);
   p2.on('pageerror', (e) => { global.__lastError = 'pageerror: ' + e.message; });

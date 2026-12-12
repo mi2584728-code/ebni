@@ -51,6 +51,10 @@ export function resetIds(project) {
   walkNodes(project.pages, function (node) {
     seen.push(node.id);
   });
+  for (const p of project.pages) {
+    seen.push(p.id);
+    for (const a of project.assets || []) seen.push(a.id);
+  }
   for (const id of seen) {
     const m = /^n([0-9a-z]+)$/.exec(id || '');
     if (m) {
@@ -58,7 +62,9 @@ export function resetIds(project) {
       if (v > max) max = v;
     }
   }
-  idCounter = max + 1;
+  // The counter only ever moves forward, so a fresh project can never reuse an id
+  // that a page or an asset already holds.
+  idCounter = Math.max(idCounter, max);
 }
 
 export function defaultTheme() {

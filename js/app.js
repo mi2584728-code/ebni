@@ -554,8 +554,12 @@ function renderPages() {
 export function addPage() {
   pushHistory('add-page');
   const lang = state.project.lang;
+  let newPageId = nextId('p');
+  while (state.project.pages.some(function (x) { return x.id === newPageId; })) {
+    newPageId = nextId('p');
+  }
   const p = {
-    id: nextId('p'),
+    id: newPageId,
     name: (lang === 'ar' ? 'صفحة ' : 'Page ') + (state.project.pages.length + 1),
     slug: 'page-' + (state.project.pages.length + 1),
     nodes: []
@@ -1569,6 +1573,8 @@ export const Ebni = {
     useProject(proj);
     state.selection = [];
     state.snapshots = [];
+    state.clipboard = null;
+    state.styleClip = null;
     state.bp = 'desktop';
     state.zoom = 1;
     state.ui.grid = false;
