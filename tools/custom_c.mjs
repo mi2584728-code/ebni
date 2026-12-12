@@ -277,6 +277,7 @@ const C = {
     await ctx.insert('navbar');
     const html = await ctx.exportHtml();
     return withExportedPage(ctx, html, async (p) => {
+      await p.setViewport({ width: 420, height: 800 });
       await p.click('.eb-nav-toggle');
       return p.$eval('.eb-nav', (el) => el.classList.contains('open'));
     });
@@ -322,6 +323,9 @@ const C = {
   },
   async 'code-css'(ctx) {
     await ctx.insert('paragraph');
+    const id = await ctx.nodeOfType('paragraph');
+    await ctx.selectNode(id);
+    await ctx.setControl('fontSize', '21');
     await ctx.ev(() => Ebni.run('show-code'));
     await ctx.ev(() => document.querySelector('[data-code-tab="css"]').click());
     return ctx.ev(() => {
@@ -368,7 +372,7 @@ const C = {
   /* ------------------------------- G34 ------------------------------- */
   async 'import-invalid'(ctx) {
     await ctx.ev(() => Ebni.run('import-json'));
-    await uploadFile(ctx, BAD);
+    await uploadFile(ctx, BAD, 'import');
     await wait(250);
     const toast = await ctx.ev(() => document.getElementById('toast').textContent);
     return ctx.ev(() => Ebni.countNodes() === 0) && toast.length > 0;

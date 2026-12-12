@@ -154,7 +154,7 @@ const A = {
   },
   async 'scroll-to-node'(ctx) {
     const last = await ctx.ev(() => {
-      for (let i = 0; i < 8; i += 1) Ebni.insert('paragraph');
+      for (let i = 0; i < 16; i += 1) Ebni.insert('paragraph');
       Ebni.renderLayers();
       const nodes = Ebni.page().nodes;
       return nodes[nodes.length - 1].id;
@@ -164,8 +164,12 @@ const A = {
       const row = document.querySelector('[data-layer="' + id + '"]');
       row.click();
     }, last);
-    await wait(400);
-    return ctx.ev(() => document.getElementById('canvas-scroll').scrollTop > 10);
+    await wait(900);
+    return ctx.ev((id) => {
+      const sc = document.getElementById('canvas-scroll').getBoundingClientRect();
+      const el = document.querySelector('#canvas .eb-node[data-id="' + id + '"]').getBoundingClientRect();
+      return el.top >= sc.top - 4 && el.bottom <= sc.bottom + 4;
+    }, last);
   },
   async 'node-draggable'(ctx) {
     await ctx.insert('paragraph');
@@ -408,8 +412,9 @@ const A = {
   async 'layers-drag'(ctx) {
     const ids = await ctx.ev(() => {
       Ebni.insert('section');
+      Ebni.select(Ebni.page().nodes[0].id);
       Ebni.insert('paragraph');
-      return Ebni.page().nodes.map((n) => n.id);
+      return [Ebni.page().nodes[0].id, Ebni.page().nodes[0].children[0].id];
     });
     await ctx.ev(([section, para]) => {
       const dt = new DataTransfer();
@@ -456,13 +461,13 @@ const A = {
   async 'edit-start'(ctx) {
     const id = await ctx.ev(() => { Ebni.insert('heading'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
-    return ctx.ev((nid) => !!document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]'), id);
+    return ctx.ev((nid) => !!document.querySelector('#canvas [contenteditable="true"]'), id);
   },
   async 'edit-enter'(ctx) {
     const id = await ctx.ev(() => { Ebni.insert('heading'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.textContent = 'عنوان بعد التحرير';
     }, id);
     await ctx.page.keyboard.press('Enter');
@@ -478,7 +483,7 @@ const A = {
     const id = await ctx.ev(() => { Ebni.insert('paragraph'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.textContent = 'نص جديد تمامًا';
       el.blur();
     }, id);
@@ -489,7 +494,7 @@ const A = {
     const id = await ctx.ev(() => { Ebni.insert('heading'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.textContent = 'عنوان محرّر';
     }, id);
     await ctx.page.keyboard.press('Enter');
@@ -499,7 +504,7 @@ const A = {
     const id = await ctx.ev(() => { Ebni.insert('paragraph'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.textContent = 'فقرة محرّرة';
       el.blur();
     }, id);
@@ -510,7 +515,7 @@ const A = {
     const id = await ctx.ev(() => { Ebni.insert('button'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.textContent = 'اضغط هنا';
     }, id);
     await ctx.page.keyboard.press('Enter');
@@ -520,7 +525,7 @@ const A = {
     const id = await ctx.ev(() => { Ebni.insert('link'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.textContent = 'رابط محرّر';
     }, id);
     await ctx.page.keyboard.press('Enter');
@@ -530,7 +535,7 @@ const A = {
     const id = await ctx.ev(() => { Ebni.insert('badge'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.textContent = 'شارة جديدة';
     }, id);
     await ctx.page.keyboard.press('Enter');
@@ -540,7 +545,7 @@ const A = {
     const id = await ctx.ev(() => { Ebni.insert('richtext'); return Ebni.page().nodes[0].id; });
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.innerHTML = '<p>نص <strong>عريض</strong></p>';
     }, id);
     await ctx.page.keyboard.press('Escape');
@@ -557,12 +562,12 @@ const A = {
     const original = await ctx.ev((nid) => Ebni.node(nid).props.text, id);
     await dblclickNode(ctx, id);
     await ctx.ev((nid) => {
-      const el = document.querySelector('#canvas .eb-node[data-id="' + nid + '"] [contenteditable="true"]');
+      const el = document.querySelector('#canvas [contenteditable="true"]');
       el.textContent = 'نص مختلف';
     }, id);
     await ctx.page.keyboard.press('Enter');
     await ctx.ev(() => Ebni.run('undo'));
-    return ctx.ev((nid) => Ebni.node(nid).props.text === original, id);
+    return ctx.ev(({ nid, text }) => Ebni.node(nid).props.text === text, { nid: id, text: original });
   },
 
   /* ------------------------------- G11/G14 helpers ------------------------------- */

@@ -13,13 +13,23 @@ export async function clickNode(ctx, id, mods) {
   const box = await nodeBox(ctx, id);
   if (!box) throw new Error('node not visible: ' + id);
   const m = mods || {};
-  await ctx.page.mouse.click(box.x, box.y, { shiftKey: !!m.shift, ctrlKey: !!m.ctrl });
+  if (m.shift) await ctx.page.keyboard.down('Shift');
+  if (m.ctrl) await ctx.page.keyboard.down('Control');
+  await ctx.page.mouse.click(box.x, box.y);
+  if (m.shift) await ctx.page.keyboard.up('Shift');
+  if (m.ctrl) await ctx.page.keyboard.up('Control');
+  await new Promise((r) => setTimeout(r, 80));
   return true;
 }
 
 export async function dblclickNode(ctx, id) {
-  const box = await nodeBox(ctx, id);
-  await ctx.page.mouse.click(box.x, box.y, { clickCount: 2 });
+  await nodeBox(ctx, id);
+  await ctx.ev((nodeId) => {
+    const el = document.querySelector('#canvas .eb-node[data-id="' + nodeId + '"]');
+    const r = el.getBoundingClientRect();
+    el.dispatchEvent(new MouseEvent('dblclick', { bubbles: true, cancelable: true, clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 }));
+  }, id);
+  await new Promise((r) => setTimeout(r, 120));
   return true;
 }
 
@@ -80,11 +90,13 @@ export async function moveNodeOnto(ctx, sourceId, targetId, where) {
   }, { src: sourceId, id: targetId || '', pos: where || 'center' });
 }
 
-export async function uploadFile(ctx, path) {
-  const handle = await ctx.page.evaluateHandle(() => window.__lastFileInput || document.querySelector('input[data-role=upload]'));
+export async function uploadFile(ctx, path, which) {
+  const handle = await ctx.page.evaluateHandle((mode) => (mode === 'import'
+    ? window.__lastFileInput
+    : (document.querySelector('input[data-role=upload]') || window.__lastFileInput)), which || 'upload');
   if (!handle || !handle.asElement()) throw new Error('no file input');
   await handle.asElement().uploadFile(path);
-  await new Promise((r) => setTimeout(r, 350));
+  await new Promise((r) => setTimeout(r, 800));
   return true;
 }
 

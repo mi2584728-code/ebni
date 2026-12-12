@@ -21,8 +21,9 @@ const browser = await puppeteer.launch({
   headless: 'new',
   args: ['--no-sandbox', '--disable-dev-shm-usage', '--window-size=1680,1000']
 });
-const page = await browser.newPage();
+let page = await browser.newPage();
 await page.setViewport({ width: 1680, height: 1000 });
+await page.setCacheEnabled(false);
 await page.setRequestInterception(true);
 page.on('request', (req) => {
   const url = req.url();
@@ -38,6 +39,27 @@ page.on('pageerror', (e) => { global.__lastError = 'pageerror: ' + e.message; })
 page.on('console', (m) => { if (m.type() === 'error') global.__lastError = 'console: ' + m.text(); });
 
 let booted = false;
+
+async function newPage() {
+  const p2 = await browser.newPage();
+  await p2.setViewport({ width: 1680, height: 1000 });
+  await p2.setCacheEnabled(false);
+  await p2.setRequestInterception(true);
+  p2.on('request', (req) => {
+    const url = req.url();
+    if (url.startsWith(BASE) || url.startsWith('data:') || url.startsWith('blob:') || url.startsWith('about:')) req.continue();
+    else req.abort();
+  });
+  p2.setDefaultTimeout(15000);
+  p2.on('pageerror', (e) => { global.__lastError = 'pageerror: ' + e.message; });
+  return p2;
+}
+
+async function recover() {
+  try { await page.close(); } catch (e) { /* already gone */ }
+  page = await newPage();
+  booted = false;
+}
 async function fresh() {
   global.__lastError = null;
   if (!booted) {
@@ -366,12 +388,16 @@ const EXPECT = {
     return ev(() => Ebni.state.zoom === 1);
   },
   grid: async (act) => {
+    const before = await ev(() => document.getElementById('canvas').classList.contains('grid-on'));
     await act();
-    return ev(() => document.getElementById('canvas').classList.contains('grid-on'));
+    const after = await ev(() => document.getElementById('canvas').classList.contains('grid-on'));
+    return before !== after;
   },
   outline: async (act) => {
+    const before = await ev(() => document.getElementById('canvas').classList.contains('outline-on'));
     await act();
-    return ev(() => document.getElementById('canvas').classList.contains('outline-on'));
+    const after = await ev(() => document.getElementById('canvas').classList.contains('outline-on'));
+    return before !== after;
   },
   snap: async (act) => {
     const before = await ev(() => Ebni.state.ui.snap);
@@ -440,6 +466,8 @@ if (SHARD) {
   const [i, n] = SHARD.split('/').map(Number);
   list = list.filter((_, idx) => idx % n === i);
 }
+if (process.env.SKIP) list = list.slice(Number(process.env.SKIP));
+if (process.env.TAKE) list = list.slice(0, Number(process.env.TAKE));
 
 for (const item of list) {
   const spec = item.t;
@@ -516,6 +544,12 @@ for (const item of list) {
   } catch (e) {
     ok = false;
     note = 'error: ' + (e && e.message ? e.message : String(e));
+    try {
+      if (!page || page.isClosed()) await recover();
+      else await page.evaluate(() => 1);
+    } catch (inner) {
+      try { await recover(); } catch (inner2) { note += ' | page recovery failed'; }
+    }
   }
   const ms = Date.now() - started;
   results.push({ id: item.id, g: item.g, ar: item.ar, en: item.en, ok: !!ok, note: note.slice(0, 300), ms: ms, pageError: global.__lastError || null });

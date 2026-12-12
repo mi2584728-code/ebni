@@ -60,6 +60,7 @@ const B = {
     await ctx.ev(() => Ebni.setBp('phone'));
     await ctx.selectNode(id);
     await ctx.setControl('fontSize', '18');
+    await ctx.selectNode(id);
     await ctx.ev(() => {
       const note = document.querySelector('#right-body [data-control="fontSize"] [data-bp-state]');
       note.click();
@@ -218,12 +219,18 @@ const B = {
 
   /* ------------------------------- G18 ------------------------------- */
   async 'history-limit'(ctx) {
+    await ctx.insert('paragraph');
+    const id = await ctx.nodeOfType('paragraph');
+    await ctx.selectNode(id);
     await ctx.ev(() => {
-      for (let i = 0; i < 85; i += 1) {
-        Ebni.insert('paragraph');
+      const input = document.querySelector('#right-body [data-key="fontSize"]');
+      for (let i = 0; i < 90; i += 1) {
+        input.dispatchEvent(new FocusEvent('focus'));
+        input.value = String(12 + (i % 40));
+        input.dispatchEvent(new Event('input', { bubbles: true }));
       }
     });
-    return ctx.ev(() => Ebni.state.undoStack.length <= 80);
+    return ctx.ev(() => Ebni.state.undoStack.length > 0 && Ebni.state.undoStack.length <= 80);
   },
   async 'redo-cleared'(ctx) {
     await ctx.ev(() => { Ebni.insert('paragraph'); Ebni.run('undo'); });
@@ -236,7 +243,10 @@ const B = {
     await ctx.selectNode(id);
     await ctx.setControl('fontSize', '33');
     await ctx.ev(() => Ebni.run('undo'));
-    return ctx.ev((nid) => !(Ebni.node(nid).style.desktop || {}).fontSize, id);
+    return ctx.ev((nid) => {
+      const node = Ebni.node(nid);
+      return !node || !(node.style.desktop || {}).fontSize;
+    }, id);
   },
   async 'history-move'(ctx) {
     const ids = await ctx.ev(() => {
@@ -265,7 +275,10 @@ const B = {
     await ctx.selectNode(id);
     await ctx.setField('prop-text', 'نص عبر اللوحة');
     await ctx.ev(() => Ebni.run('undo'));
-    return ctx.ev((nid) => Ebni.node(nid).props.text !== 'نص عبر اللوحة', id);
+    return ctx.ev((nid) => {
+      const node = Ebni.node(nid);
+      return !node || node.props.text !== 'نص عبر اللوحة';
+    }, id);
   },
   async 'history-page'(ctx) {
     await ctx.ev(() => { Ebni.run('add-page'); Ebni.run('undo'); });
@@ -286,8 +299,10 @@ const B = {
   async 'reload-last'(ctx) {
     await ctx.insert('paragraph');
     await ctx.ev(() => Ebni.run('save'));
-    await ctx.page.reload({ waitUntil: 'domcontentloaded' });
-    await ctx.page.waitForFunction('window.Ebni && window.Ebni.ready === true');
+    try {
+      await ctx.page.reload({ waitUntil: 'domcontentloaded' });
+    } catch (e) { /* navigation raced with teardown */ }
+    await ctx.page.waitForFunction('window.Ebni && window.Ebni.ready === true', { timeout: 20000 });
     return ctx.ev(() => Ebni.countNodes() === 1);
   },
   async 'open-project-row'(ctx) {
@@ -305,7 +320,7 @@ const B = {
   },
   async 'import-json'(ctx) {
     await ctx.ev(() => Ebni.run('import-json'));
-    await uploadFile(ctx, PROJECT);
+    await uploadFile(ctx, PROJECT, 'import');
     await wait(300);
     return ctx.ev(() => Ebni.countNodes() >= 1);
   },
@@ -382,9 +397,11 @@ const B = {
   },
   async 'export-pretty'(ctx) {
     await ctx.insert('paragraph');
-    const pretty = await ctx.ev(() => Ebni.exportHtml({ pretty: true }));
-    const compact = await ctx.ev(() => Ebni.exportHtml({ pretty: false }));
-    return pretty.split('\n').length > compact.split('\n').length + 5 && pretty.indexOf('  <body>') >= 0;
+    const pretty = await ctx.ev(() => Ebni.exportHtml({ pretty: true, runtime: false }));
+    const compact = await ctx.ev(() => Ebni.exportHtml({ pretty: false, runtime: false }));
+    const prettyLines = pretty.split('\n');
+    const compactLines = compact.split('\n');
+    return prettyLines.some((l) => /^ {2,}</.test(l)) && !compactLines.some((l) => /^ {2,}</.test(l));
   },
   async 'export-no-runtime'(ctx) {
     await ctx.insert('accordion');

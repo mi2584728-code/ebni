@@ -79,7 +79,7 @@ export function buildDocument(project, p, opts) {
   const before = html.slice(0, bodyStart);
   const middle = html.slice(bodyStart, bodyEnd);
   const after = html.slice(bodyEnd);
-  return before + '\n' + indentHtml(middle) + '\n' + after;
+  return before + '\n' + indentHtml(middle, 1) + '\n' + after;
 }
 
 export function pageFileName(project, p) {

@@ -313,8 +313,8 @@ export function nodeHtml(node, ctx) {
   return clone.outerHTML;
 }
 
-export function indentHtml(html) {
-  let depth = 0;
+export function indentHtml(html, startDepth) {
+  let depth = startDepth || 0;
   const lines = html.replace(/></g, '>\n<').split('\n');
   const out = [];
   for (const line of lines) {

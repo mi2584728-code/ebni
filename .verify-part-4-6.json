@@ -1,0 +1,759 @@
+{
+ "base": "http://localhost:8899/",
+ "ranAt": "2026-12-12T22:09:53.057Z",
+ "total": 75,
+ "passed": 75,
+ "failed": 0,
+ "results": [
+  {
+   "id": "F005",
+   "g": "G01",
+   "ar": "تنزيل ملف المشروع بصيغة JSON",
+   "en": "Download the project as JSON",
+   "ok": true,
+   "note": "cmd=export-json",
+   "ms": 4105,
+   "pageError": "console: Failed to load resource: net::ERR_FAILED"
+  },
+  {
+   "id": "F011",
+   "g": "G01",
+   "ar": "إضافة صفحة جديدة",
+   "en": "Add a new page",
+   "ok": true,
+   "note": "cmd=add-page",
+   "ms": 350,
+   "pageError": null
+  },
+  {
+   "id": "F017",
+   "g": "G02",
+   "ar": "قسم (section)",
+   "en": "Section",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 621,
+   "pageError": null
+  },
+  {
+   "id": "F023",
+   "g": "G02",
+   "ar": "كارت",
+   "en": "Card",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 768,
+   "pageError": null
+  },
+  {
+   "id": "F029",
+   "g": "G02",
+   "ar": "فاصل أفقي",
+   "en": "Horizontal divider",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 809,
+   "pageError": null
+  },
+  {
+   "id": "F035",
+   "g": "G02",
+   "ar": "سحب عنصر داخل كارت",
+   "en": "Drop an element inside a card",
+   "ok": true,
+   "note": "custom=drop-inside-card",
+   "ms": 762,
+   "pageError": null
+  },
+  {
+   "id": "F041",
+   "g": "G03",
+   "ar": "بلوك كود",
+   "en": "Code block",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 1871,
+   "pageError": null
+  },
+  {
+   "id": "F047",
+   "g": "G03",
+   "ar": "فيديو mp4",
+   "en": "mp4 video",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 6289,
+   "pageError": null
+  },
+  {
+   "id": "F053",
+   "g": "G04",
+   "ar": "شريط تنقّل",
+   "en": "Navigation bar",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 3161,
+   "pageError": null
+  },
+  {
+   "id": "F059",
+   "g": "G04",
+   "ar": "روابط تواصل اجتماعي",
+   "en": "Social links",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 9437,
+   "pageError": null
+  },
+  {
+   "id": "F065",
+   "g": "G05",
+   "ar": "خط الإفلات يوضح مكان الإدراج",
+   "en": "Drop line shows the insertion point",
+   "ok": true,
+   "note": "custom=dnd-line",
+   "ms": 5046,
+   "pageError": null
+  },
+  {
+   "id": "F071",
+   "g": "G05",
+   "ar": "شبكة خلفية للتصميم",
+   "en": "Background design grid",
+   "ok": true,
+   "note": "cmd=toggle-grid",
+   "ms": 1217,
+   "pageError": null
+  },
+  {
+   "id": "F077",
+   "g": "G05",
+   "ar": "النقر على مساحة فارغة يلغي التحديد",
+   "en": "Clicking empty space deselects",
+   "ok": true,
+   "note": "custom=deselect-empty",
+   "ms": 1769,
+   "pageError": null
+  },
+  {
+   "id": "F083",
+   "g": "G05",
+   "ar": "تلميح الصفحة الفارغة",
+   "en": "Empty page hint",
+   "ok": true,
+   "note": "custom=empty-hint",
+   "ms": 311,
+   "pageError": null
+  },
+  {
+   "id": "F089",
+   "g": "G06",
+   "ar": "تغيير الارتفاع بالسحب",
+   "en": "Change height by dragging",
+   "ok": true,
+   "note": "custom=resize-height",
+   "ms": 1332,
+   "pageError": null
+  },
+  {
+   "id": "F095",
+   "g": "G06",
+   "ar": "نسخ العنصر ولصقه",
+   "en": "Copy and paste an element",
+   "ok": true,
+   "note": "custom=copy-paste",
+   "ms": 679,
+   "pageError": null
+  },
+  {
+   "id": "F101",
+   "g": "G07",
+   "ar": "إخراج عنصر من الأب",
+   "en": "Lift an element out of its parent",
+   "ok": true,
+   "note": "cmd=outdent",
+   "ms": 1201,
+   "pageError": null
+  },
+  {
+   "id": "F107",
+   "g": "G07",
+   "ar": "العناصر النصية لا تقبل أبناء",
+   "en": "Text elements reject children",
+   "ok": true,
+   "note": "custom=leaf-no-children",
+   "ms": 933,
+   "pageError": null
+  },
+  {
+   "id": "F113",
+   "g": "G08",
+   "ar": "الاختيار من الطبقات يحدد على اللوحة",
+   "en": "Selecting in layers selects on canvas",
+   "ok": true,
+   "note": "custom=layers-select",
+   "ms": 783,
+   "pageError": null
+  },
+  {
+   "id": "F119",
+   "g": "G08",
+   "ar": "إعادة الترتيب بالسحب في الطبقات",
+   "en": "Reorder by dragging in layers",
+   "ok": true,
+   "note": "custom=layers-drag",
+   "ms": 946,
+   "pageError": null
+  },
+  {
+   "id": "F125",
+   "g": "G09",
+   "ar": "Enter يحفظ النص",
+   "en": "Enter commits the text",
+   "ok": true,
+   "note": "custom=edit-enter",
+   "ms": 648,
+   "pageError": null
+  },
+  {
+   "id": "F131",
+   "g": "G09",
+   "ar": "تحرير رابط نصي",
+   "en": "Edit a link label",
+   "ok": true,
+   "note": "custom=edit-link",
+   "ms": 781,
+   "pageError": null
+  },
+  {
+   "id": "F137",
+   "g": "G10",
+   "ar": "حجم الخط",
+   "en": "Font size",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 814,
+   "pageError": null
+  },
+  {
+   "id": "F143",
+   "g": "G10",
+   "ar": "محاذاة النص",
+   "en": "Text alignment",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 924,
+   "pageError": null
+  },
+  {
+   "id": "F149",
+   "g": "G10",
+   "ar": "التفاف المسافات",
+   "en": "White space handling",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 896,
+   "pageError": null
+  },
+  {
+   "id": "F155",
+   "g": "G10",
+   "ar": "محاذاة رأسية للنص",
+   "en": "Vertical alignment",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 868,
+   "pageError": null
+  },
+  {
+   "id": "F161",
+   "g": "G11",
+   "ar": "تكرار الخلفية",
+   "en": "Background repeat",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 730,
+   "pageError": null
+  },
+  {
+   "id": "F167",
+   "g": "G11",
+   "ar": "لوحة ألوان جاهزة من ٣٠ لونًا",
+   "en": "Built-in palette of 30 colours",
+   "ok": true,
+   "note": "custom=palette-strip",
+   "ms": 698,
+   "pageError": null
+  },
+  {
+   "id": "F173",
+   "g": "G12",
+   "ar": "حشو أسفل",
+   "en": "Padding bottom",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 884,
+   "pageError": null
+  },
+  {
+   "id": "F179",
+   "g": "G12",
+   "ar": "مسافة الصفوف",
+   "en": "Row gap",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 734,
+   "pageError": null
+  },
+  {
+   "id": "F185",
+   "g": "G12",
+   "ar": "نسبة العرض للارتفاع",
+   "en": "Aspect ratio",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 922,
+   "pageError": null
+  },
+  {
+   "id": "F191",
+   "g": "G13",
+   "ar": "استدارة الزوايا",
+   "en": "Corner radius",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 897,
+   "pageError": null
+  },
+  {
+   "id": "F197",
+   "g": "G13",
+   "ar": "مسافة الإطار",
+   "en": "Outline offset",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 749,
+   "pageError": null
+  },
+  {
+   "id": "F203",
+   "g": "G13",
+   "ar": "انتقال ناعم للتغييرات",
+   "en": "Smooth transition on changes",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 894,
+   "pageError": null
+  },
+  {
+   "id": "F209",
+   "g": "G14",
+   "ar": "توزيع أفقي",
+   "en": "Justify content",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 871,
+   "pageError": null
+  },
+  {
+   "id": "F215",
+   "g": "G14",
+   "ar": "أساس العنصر",
+   "en": "Flex basis",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 758,
+   "pageError": null
+  },
+  {
+   "id": "F221",
+   "g": "G14",
+   "ar": "طبقة العنصر",
+   "en": "Z-index",
+   "ok": true,
+   "note": "set=ok canvas=true export=true",
+   "ms": 924,
+   "pageError": null
+  },
+  {
+   "id": "F227",
+   "g": "G15",
+   "ar": "عرض لوحة التابلت 820px",
+   "en": "Tablet canvas is 820px wide",
+   "ok": true,
+   "note": "custom=bp-tablet-width",
+   "ms": 237,
+   "pageError": null
+  },
+  {
+   "id": "F233",
+   "g": "G15",
+   "ar": "عدّاد الخصائص لكل نقطة",
+   "en": "Property count per breakpoint",
+   "ok": true,
+   "note": "custom=bp-counts",
+   "ms": 945,
+   "pageError": null
+  },
+  {
+   "id": "F239",
+   "g": "G16",
+   "ar": "إضافة صورة برابط",
+   "en": "Add an image by URL",
+   "ok": true,
+   "note": "custom=image-url",
+   "ms": 178,
+   "pageError": null
+  },
+  {
+   "id": "F245",
+   "g": "G16",
+   "ar": "صورة الخلفية من المكتبة",
+   "en": "Background image from the library",
+   "ok": true,
+   "note": "custom=bg-image-asset",
+   "ms": 1785,
+   "pageError": "console: Failed to load resource: net::ERR_FAILED"
+  },
+  {
+   "id": "F251",
+   "g": "G17",
+   "ar": "حقل رابط للنص",
+   "en": "Link field on text",
+   "ok": true,
+   "note": "set=ok dom=true props={\"text\":\"اقرأ المزيد\",\"href\":\"#contact\",\"target\":false}",
+   "ms": 639,
+   "pageError": null
+  },
+  {
+   "id": "F257",
+   "g": "G17",
+   "ar": "روابط التواصل في التذييل",
+   "en": "Social links in the footer",
+   "ok": true,
+   "note": "custom=footer-social",
+   "ms": 587,
+   "pageError": null
+  },
+  {
+   "id": "F263",
+   "g": "G18",
+   "ar": "النقل يدخل السجل",
+   "en": "Moves enter the history",
+   "ok": true,
+   "note": "custom=history-move",
+   "ms": 942,
+   "pageError": null
+  },
+  {
+   "id": "F269",
+   "g": "G19",
+   "ar": "مؤشر حالة الحفظ",
+   "en": "Save-state indicator",
+   "ok": true,
+   "note": "custom=save-indicator",
+   "ms": 534,
+   "pageError": null
+  },
+  {
+   "id": "F275",
+   "g": "G19",
+   "ar": "اسم المشروع داخل الملف",
+   "en": "Project name inside the file",
+   "ok": true,
+   "note": "custom=project-name-in-file",
+   "ms": 168,
+   "pageError": null
+  },
+  {
+   "id": "F281",
+   "g": "G20",
+   "ar": "قالب مطعم أو كافيه",
+   "en": "Restaurant template",
+   "ok": true,
+   "note": "custom=tpl-restaurant",
+   "ms": 542,
+   "pageError": null
+  },
+  {
+   "id": "F287",
+   "g": "G20",
+   "ar": "القالب يضبط لغة الصفحة واتجاهها",
+   "en": "A template sets the page language and direction",
+   "ok": true,
+   "note": "custom=tpl-lang",
+   "ms": 576,
+   "pageError": null
+  },
+  {
+   "id": "F293",
+   "g": "G21",
+   "ar": "اسم ملف من رابط الصفحة",
+   "en": "File name from the page slug",
+   "ok": true,
+   "note": "custom=export-filename",
+   "ms": 361,
+   "pageError": null
+  },
+  {
+   "id": "F299",
+   "g": "G21",
+   "ar": "ملف يعمل بدون خادم أو مكتبات",
+   "en": "A file that works with no server or libraries",
+   "ok": true,
+   "note": "custom=export-standalone",
+   "ms": 539,
+   "pageError": null
+  },
+  {
+   "id": "F305",
+   "g": "G22",
+   "ar": "استدارة عامة",
+   "en": "Global radius",
+   "ok": true,
+   "note": "custom=theme-radius",
+   "ms": 345,
+   "pageError": null
+  },
+  {
+   "id": "F311",
+   "g": "G23",
+   "ar": "اتجاه اللوحة يتبع لغة الصفحة",
+   "en": "Canvas direction follows the page language",
+   "ok": true,
+   "note": "custom=canvas-dir",
+   "ms": 406,
+   "pageError": null
+  },
+  {
+   "id": "F317",
+   "g": "G23",
+   "ar": "سمة lang على عنصر html",
+   "en": "lang attribute on the html element",
+   "ok": true,
+   "note": "custom=html-lang",
+   "ms": 223,
+   "pageError": null
+  },
+  {
+   "id": "F323",
+   "g": "G24",
+   "ar": "نافذة الحوار معلّمة كـ modal",
+   "en": "Dialog marked as modal",
+   "ok": true,
+   "note": "custom=dialog-modal",
+   "ms": 317,
+   "pageError": null
+  },
+  {
+   "id": "F329",
+   "g": "G24",
+   "ar": "فحص ترتيب العناوين",
+   "en": "Heading order check",
+   "ok": true,
+   "note": "check=heading-order",
+   "ms": 461,
+   "pageError": null
+  },
+  {
+   "id": "F335",
+   "g": "G25",
+   "ar": "Delete للحذف",
+   "en": "Delete to remove",
+   "ok": true,
+   "note": "key=delete",
+   "ms": 994,
+   "pageError": null
+  },
+  {
+   "id": "F341",
+   "g": "G25",
+   "ar": "Ctrl+E للتصدير",
+   "en": "Ctrl+E to export",
+   "ok": true,
+   "note": "key=ctrl+e",
+   "ms": 334,
+   "pageError": null
+  },
+  {
+   "id": "F347",
+   "g": "G26",
+   "ar": "تبويبات المكتبة (عناصر/طبقات/قوالب/وسائط)",
+   "en": "Library tabs (elements/layers/templates/media)",
+   "ok": true,
+   "note": "custom=left-tabs",
+   "ms": 227,
+   "pageError": null
+  },
+  {
+   "id": "F353",
+   "g": "G26",
+   "ar": "قائمة سياق بالزر الأيمن",
+   "en": "Right-click context menu",
+   "ok": true,
+   "note": "custom=context-menu",
+   "ms": 659,
+   "pageError": null
+  },
+  {
+   "id": "F359",
+   "g": "G26",
+   "ar": "طي أقسام لوحة الخصائص",
+   "en": "Collapse property sections",
+   "ok": true,
+   "note": "custom=panel-sections",
+   "ms": 1205,
+   "pageError": null
+  },
+  {
+   "id": "F365",
+   "g": "G27",
+   "ar": "اسم الوسيط يظهر تحت المصغّرة",
+   "en": "Asset name under the thumbnail",
+   "ok": true,
+   "note": "custom=assets-name",
+   "ms": 1008,
+   "pageError": null
+  },
+  {
+   "id": "F371",
+   "g": "G28",
+   "ar": "عنوان الصفحة",
+   "en": "Page title",
+   "ok": true,
+   "note": "custom=meta-title-field",
+   "ms": 184,
+   "pageError": null
+  },
+  {
+   "id": "F377",
+   "g": "G28",
+   "ar": "أيقونة الموقع",
+   "en": "Site favicon",
+   "ok": true,
+   "note": "custom=meta-favicon",
+   "ms": 189,
+   "pageError": null
+  },
+  {
+   "id": "F383",
+   "g": "G29",
+   "ar": "ثلاث مميزات",
+   "en": "Three features",
+   "ok": true,
+   "note": "nodes=16",
+   "ms": 418,
+   "pageError": null
+  },
+  {
+   "id": "F389",
+   "g": "G29",
+   "ar": "فريق العمل",
+   "en": "Team",
+   "ok": true,
+   "note": "nodes=16",
+   "ms": 447,
+   "pageError": null
+  },
+  {
+   "id": "F395",
+   "g": "G30",
+   "ar": "نموذج",
+   "en": "Form container",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 775,
+   "pageError": null
+  },
+  {
+   "id": "F401",
+   "g": "G30",
+   "ar": "زر إرسال",
+   "en": "Submit button",
+   "ok": true,
+   "note": "dom=true export=true",
+   "ms": 383,
+   "pageError": null
+  },
+  {
+   "id": "F407",
+   "g": "G30",
+   "ar": "نص توضيحي داخل الحقل",
+   "en": "Placeholder text inside a field",
+   "ok": true,
+   "note": "set=ok dom=true props={\"label\":\"الاسم\",\"name\":\"name\",\"placeholder\":\"اكتب هنا\",\"type\":\"text\",\"required\":false}",
+   "ms": 805,
+   "pageError": null
+  },
+  {
+   "id": "F413",
+   "g": "G31",
+   "ar": "النموذج يمنع الإرسال الفارغ",
+   "en": "The form blocks an empty submit",
+   "ok": true,
+   "note": "custom=export-required",
+   "ms": 2136,
+   "pageError": null
+  },
+  {
+   "id": "F419",
+   "g": "G32",
+   "ar": "نسخ الكود للحافظة",
+   "en": "Copy the code to the clipboard",
+   "ok": true,
+   "note": "custom=code-copy",
+   "ms": 410,
+   "pageError": null
+  },
+  {
+   "id": "F425",
+   "g": "G32",
+   "ar": "تسمية الطبقة (F2)",
+   "en": "Rename a layer (F2)",
+   "ok": true,
+   "note": "custom=layer-name",
+   "ms": 438,
+   "pageError": null
+  },
+  {
+   "id": "F431",
+   "g": "G33",
+   "ar": "فحص الصفحة الفارغة",
+   "en": "Empty page check",
+   "ok": true,
+   "note": "check=empty-page",
+   "ms": 163,
+   "pageError": null
+  },
+  {
+   "id": "F437",
+   "g": "G34",
+   "ar": "رسالة واضحة عند امتلاء التخزين",
+   "en": "Clear message when storage is full",
+   "ok": true,
+   "note": "custom=storage-full",
+   "ms": 186,
+   "pageError": null
+  },
+  {
+   "id": "F443",
+   "g": "G34",
+   "ar": "حد أدنى لحجم العنصر عند السحب",
+   "en": "Minimum element size while resizing",
+   "ok": true,
+   "note": "custom=resize-min",
+   "ms": 703,
+   "pageError": null
+  },
+  {
+   "id": "F449",
+   "g": "G35",
+   "ar": "تلميح عند عدم تحديد عنصر",
+   "en": "Hint when nothing is selected",
+   "ok": true,
+   "note": "custom=no-selection-hint",
+   "ms": 111,
+   "pageError": null
+  }
+ ]
+}

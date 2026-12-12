@@ -210,7 +210,6 @@ function onCanvasClick(e) {
   if (!node) return;
   const interactive = e.target.closest('.eb-btn, .eb-acc-head, .eb-tab, .eb-nav-toggle, .eb-modal-close');
   if (interactive && !e.shiftKey) e.preventDefault();
-  selectNode(id, e.shiftKey || e.ctrlKey || e.metaKey);
 }
 
 function onCanvasContextMenu(e) {
@@ -250,6 +249,14 @@ export function startEdit(id) {
   editingId = id;
   target.setAttribute('contenteditable', 'true');
   target.classList.add('eb-editing');
+  target.addEventListener('blur', function onBlur() {
+    target.removeEventListener('blur', onBlur);
+    if (editingId === id) {
+      stopEdit(true);
+      refresh();
+      window.dispatchEvent(new CustomEvent('ebni:changed', { detail: { reason: 'text' } }));
+    }
+  });
   target.focus();
   const range = document.createRange();
   range.selectNodeContents(target);

@@ -406,6 +406,7 @@ function contentFields(node, def) {
 
 function applyProp(node, key, value) {
   setProp(node.id, key, value);
+  refresh();
   state.dirty = true;
   window.dispatchEvent(new CustomEvent('ebni:changed', { detail: { reason: 'prop', id: node.id, key: key } }));
 }

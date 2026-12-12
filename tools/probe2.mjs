@@ -1,0 +1,25 @@
+import puppeteer from 'puppeteer-core';
+const b = await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox']});
+const p = await b.newPage();
+await p.setViewport({width:1680,height:1000});
+await p.setRequestInterception(true);
+p.on('request', r => r.url().startsWith('http://localhost:8899/') ? r.continue() : r.abort());
+await p.goto('http://localhost:8899/', {waitUntil:'domcontentloaded'});
+await p.waitForFunction('window.Ebni && window.Ebni.ready');
+await p.evaluate(() => { Ebni.insert('heading'); Ebni.reset(); Ebni.insert('heading'); });
+const box = await p.evaluate(() => { const el=document.querySelector('#canvas .eb-node'); el.scrollIntoView({block:'center'}); const r=el.getBoundingClientRect(); return {x:r.left+r.width/2,y:r.top+r.height/2}; });
+console.log('box', box);
+const dbg = await p.evaluate(() => {
+  const el = document.querySelector('#canvas .eb-node');
+  let fired = [];
+  ['mousedown','click','dblclick'].forEach(t => el.addEventListener(t, () => fired.push(t)));
+  window.__fired = fired;
+  return el.getAttribute('data-id');
+});
+await p.mouse.click(box.x, box.y, {clickCount:2});
+await new Promise(r=>setTimeout(r,200));
+console.log('fired', await p.evaluate(()=>window.__fired));
+console.log('editable', await p.evaluate(()=>!!document.querySelector('#canvas [contenteditable="true"]')));
+console.log('editRet', await p.evaluate((id)=>Ebni.editText(id), dbg));
+console.log('editable2', await p.evaluate(()=>!!document.querySelector('#canvas [contenteditable="true"]')));
+await b.close();

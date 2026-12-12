@@ -1,0 +1,11 @@
+import puppeteer from 'puppeteer-core';
+const b = await puppeteer.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox']});
+const p = await b.newPage();
+await p.setRequestInterception(true);
+p.on('request', r => r.url().startsWith('http://localhost:8899/') ? r.continue() : r.abort());
+await p.goto('http://localhost:8899/', {waitUntil:'domcontentloaded'});
+await p.waitForFunction('window.Ebni && window.Ebni.ready');
+const out = await p.evaluate(() => { Ebni.reset(); Ebni.insert('paragraph'); const pretty = Ebni.exportHtml({pretty:true, runtime:false}); const compact = Ebni.exportHtml({pretty:false, runtime:false}); return {pretty: pretty.slice(0, 700), prettyLines: pretty.split('\n').length, compactLines: compact.split('\n').length}; });
+console.log(out.prettyLines, out.compactLines);
+console.log(out.pretty);
+await b.close();

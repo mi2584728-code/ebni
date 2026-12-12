@@ -5,7 +5,7 @@ import {
   createNode, cloneWithNewIds, pushHistory, undo, redo, canUndo, canRedo, select, select as selectIds,
   saveProject, loadProject, deleteProject, readIndex, useProject, projectJSON, importProject,
   readUi, writeUi, saveSnapshot, restoreSnapshot, addAsset, findAsset, nextId, setStyle, setProp,
-  effectiveStyle, countNodes, BP_WIDTH, defaultTheme, eachNode
+  effectiveStyle, countNodes, BP_WIDTH, defaultTheme, eachNode, stats
 } from './store.js';
 import { ELEMENTS, elementDef, elementLabel, defaultProps, isContainer, h } from './elements.js';
 import { CONTROLS, CONTROL_MAP, SECTIONS, FONTS, PALETTE } from './styles.js';

@@ -262,7 +262,9 @@ export function moveNode(id, parentId, index) {
   }
   hit.list.splice(hit.index, 1);
   let targetIndex = index;
-  if (hit.parent && parentId && hit.parent.id === parentId && hit.index < index) targetIndex -= 1;
+  const fromParent = hit.parent ? hit.parent.id : null;
+  const toParent = parentId || null;
+  if (fromParent === toParent && hit.index < index) targetIndex -= 1;
   insertNode(node, parentId, targetIndex);
   return true;
 }
