@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "id": "prjtest",
+ "name": "مشروع مستورد",
+ "lang": "ar",
+ "dir": "rtl",
+ "theme": {
+  "primary": "#2563eb",
+  "primaryText": "#fff",
+  "text": "#111827",
+  "muted": "#6b7280",
+  "background": "#fff",
+  "surface": "#f8fafc",
+  "border": "#e2e8f0",
+  "font": "cairo",
+  "radius": 12,
+  "space": 8,
+  "shadow": "soft",
+  "container": 1120
+ },
+ "pages": [
+  {
+   "id": "p1",
+   "name": "الرئيسية",
+   "slug": "index",
+   "nodes": [
+    {
+     "id": "n2",
+     "type": "heading",
+     "name": "",
+     "props": {
+      "text": "عنوان مستورد",
+      "level": 2
+     },
+     "style": {
+      "desktop": {},
+      "tablet": {},
+      "phone": {}
+     },
+     "children": [],
+     "locked": false,
+     "hidden": false
+    }
+   ]
+  }
+ ],
+ "assets": [],
+ "meta": {
+  "title": "مستورد",
+  "description": "",
+  "favicon": "",
+  "ogImage": "",
+  "lang": "ar",
+  "dir": "rtl",
+  "canonical": "",
+  "robots": "index,follow"
+ }
+}

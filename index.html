@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ابني · Ebni — باني المواقع بالسحب والإفلات</title>
+<meta name="description" content="ابني (Ebni) باني مواقع كامل يعمل في المتصفح: اسحب، أفلت، نسّق، صدّر صفحة عربية أو إنجليزية جاهزة.">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app" class="app">
+
+  <header class="topbar" id="topbar">
+    <div class="brand" title="ابني · Ebni">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="2" y="2" width="12" height="12" rx="3" fill="#38bdf8"/>
+        <rect x="18" y="2" width="12" height="12" rx="3" fill="#818cf8"/>
+        <rect x="2" y="18" width="12" height="12" rx="3" fill="#f472b6"/>
+        <rect x="18" y="18" width="12" height="12" rx="3" fill="#34d399"/>
+      </svg>
+      <span class="brand-name" data-i18n="app.name">ابني</span>
+      <span class="brand-sub">Ebni</span>
+    </div>
+
+    <div class="topbar-group">
+      <button class="btn icon" id="btn-new" data-cmd="new-project" title="مشروع جديد" aria-label="مشروع جديد">
+        <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <button class="btn icon" id="btn-open" data-cmd="open-project" title="فتح مشروع" aria-label="فتح مشروع">
+        <svg viewBox="0 0 24 24"><path d="M3 7h6l2 2h10v10H3z"/></svg>
+      </button>
+      <button class="btn icon" id="btn-save" data-cmd="save" title="حفظ" aria-label="حفظ">
+        <svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v6h8V4"/></svg>
+      </button>
+      <span class="save-state" id="save-state" aria-live="polite">محفوظ</span>
+    </div>
+
+    <div class="topbar-group pages">
+      <label class="sr-only" for="page-select" data-i18n="page.select">الصفحة</label>
+      <select id="page-select" class="select"></select>
+      <button class="btn icon sm" data-cmd="add-page" title="صفحة جديدة" aria-label="صفحة جديدة">+</button>
+      <button class="btn icon sm" data-cmd="rename-page" title="تسمية الصفحة" aria-label="تسمية الصفحة">✎</button>
+      <button class="btn icon sm" data-cmd="delete-page" title="حذف الصفحة" aria-label="حذف الصفحة">🗑</button>
+    </div>
+
+    <div class="topbar-group bp" role="tablist" aria-label="نقاط التوقف">
+      <button class="bp-btn active" role="tab" data-bp="desktop" aria-selected="true" title="سطح المكتب">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+        <span data-i18n="bp.desktop">سطح المكتب</span>
+      </button>
+      <button class="bp-btn" role="tab" data-bp="tablet" aria-selected="false" title="تابلت">
+        <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M11 18h2"/></svg>
+        <span data-i18n="bp.tablet">تابلت</span>
+      </button>
+      <button class="bp-btn" role="tab" data-bp="phone" aria-selected="false" title="موبايل">
+        <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 19h2"/></svg>
+        <span data-i18n="bp.phone">موبايل</span>
+      </button>
+    </div>
+
+    <div class="topbar-group tools">
+      <button class="btn icon" data-cmd="undo" title="تراجع (Ctrl+Z)" aria-label="تراجع">
+        <svg viewBox="0 0 24 24"><path d="M9 7H5v4"/><path d="M5 11a7 7 0 1 1 7 7"/></svg>
+      </button>
+      <button class="btn icon" data-cmd="redo" title="إعادة (Ctrl+Y)" aria-label="إعادة">
+        <svg viewBox="0 0 24 24"><path d="M15 7h4v4"/><path d="M19 11a7 7 0 1 0-7 7"/></svg>
+      </button>
+      <button class="btn icon" data-cmd="zoom-out" title="تصغير" aria-label="تصغير">−</button>
+      <span class="zoom-label" id="zoom-label">100%</span>
+      <button class="btn icon" data-cmd="zoom-in" title="تكبير" aria-label="تكبير">+</button>
+      <button class="btn icon" data-cmd="zoom-fit" title="ملاءمة الشاشة" aria-label="ملاءمة الشاشة">⤢</button>
+      <button class="btn icon" data-cmd="preview" title="معاينة (Ctrl+P)" aria-label="معاينة">
+        <svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+      </button>
+      <button class="btn icon" data-cmd="show-code" title="كود الصفحة" aria-label="كود الصفحة">&lt;/&gt;</button>
+      <button class="btn" data-cmd="export-html" title="تصدير HTML">
+        <span data-i18n="btn.export">تصدير</span>
+      </button>
+      <button class="btn primary" data-cmd="publish" title="نشر/فتح الصفحة">
+        <span data-i18n="btn.publish">معاينة الصفحة</span>
+      </button>
+    </div>
+
+    <div class="topbar-group end">
+      <button class="btn icon" data-cmd="help" title="مساعدة (F1)" aria-label="مساعدة">?</button>
+      <button class="btn lang-btn" data-cmd="toggle-lang" title="تبديل لغة الواجهة" aria-label="تبديل لغة الواجهة">
+        <span id="lang-label">EN</span>
+      </button>
+      <button class="btn icon theme-btn" data-cmd="toggle-editor-theme" title="وضع المحرر" aria-label="وضع المحرر">◐</button>
+    </div>
+  </header>
+
+  <div class="workspace" id="workspace">
+
+    <aside class="left-panel" id="left-panel" aria-label="المكتبة">
+      <div class="panel-tabs" role="tablist">
+        <button class="ptab active" role="tab" data-pane="palette" aria-selected="true" data-i18n="tab.elements">عناصر</button>
+        <button class="ptab" role="tab" data-pane="layers" aria-selected="false" data-i18n="tab.layers">الطبقات</button>
+        <button class="ptab" role="tab" data-pane="templates" aria-selected="false" data-i18n="tab.templates">قوالب</button>
+        <button class="ptab" role="tab" data-pane="assets" aria-selected="false" data-i18n="tab.assets">وسائط</button>
+      </div>
+      <div class="panel-search">
+        <input type="search" id="element-search" class="input" placeholder="ابحث عن عنصر…" aria-label="بحث في العناصر">
+      </div>
+      <div class="panel-body">
+        <div class="pane" id="pane-palette" role="tabpanel"></div>
+        <div class="pane hidden" id="pane-layers" role="tabpanel"></div>
+        <div class="pane hidden" id="pane-templates" role="tabpanel"></div>
+        <div class="pane hidden" id="pane-assets" role="tabpanel"></div>
+      </div>
+      <button class="panel-collapse" data-cmd="toggle-left" title="إخفاء/إظهار المكتبة">‹</button>
+    </aside>
+
+    <main class="stage" id="stage">
+      <div class="stage-toolbar">
+        <span class="stage-path" id="stage-path">الصفحة</span>
+        <span class="stage-spacer"></span>
+        <label class="chk"><input type="checkbox" id="chk-grid" data-cmd="toggle-grid"> <span data-i18n="canvas.grid">الشبكة</span></label>
+        <label class="chk"><input type="checkbox" id="chk-snap" data-cmd="toggle-snap" checked> <span data-i18n="canvas.snap">المحاذاة</span></label>
+        <label class="chk"><input type="checkbox" id="chk-outline" data-cmd="toggle-outline"> <span data-i18n="canvas.outline">إطار العناصر</span></label>
+        <span class="stage-size" id="stage-size">1200 × 900</span>
+      </div>
+      <div class="canvas-scroll" id="canvas-scroll">
+        <div class="canvas-ruler" id="canvas-ruler" aria-hidden="true"></div>
+        <div class="canvas-holder" id="canvas-holder">
+          <div id="canvas" class="canvas" dir="rtl" lang="ar" tabindex="0" aria-label="منطقة التصميم"></div>
+          <div class="drop-line" id="drop-line" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="statusbar" id="statusbar">
+        <span id="status-selection">لا يوجد تحديد</span>
+        <span class="dot">·</span>
+        <span id="status-nodes">0 عنصر</span>
+        <span class="dot">·</span>
+        <span id="status-bp">سطح المكتب</span>
+        <span class="stage-spacer"></span>
+        <span id="status-message" class="status-message" aria-live="polite"></span>
+      </div>
+    </main>
+
+    <aside class="right-panel" id="right-panel" aria-label="لوحة التنسيق">
+      <div class="panel-tabs" role="tablist">
+        <button class="ptab active" role="tab" data-rtab="style" aria-selected="true" data-i18n="rtab.style">تنسيق</button>
+        <button class="ptab" role="tab" data-rtab="layout" aria-selected="false" data-i18n="rtab.layout">تخطيط</button>
+        <button class="ptab" role="tab" data-rtab="page" aria-selected="false" data-i18n="rtab.page">الصفحة</button>
+        <button class="ptab" role="tab" data-rtab="checks" aria-selected="false" data-i18n="rtab.checks">فحص</button>
+      </div>
+      <div class="panel-body" id="right-body"></div>
+      <button class="panel-collapse" data-cmd="toggle-right" title="إخفاء/إظهار اللوحة">›</button>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="overlay hidden" id="overlay">
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <header class="modal-head">
+        <h2 id="modal-title">عنوان</h2>
+        <button class="btn icon" data-cmd="close-modal" aria-label="إغلاق">✕</button>
+      </header>
+      <div class="modal-body" id="modal-body"></div>
+      <footer class="modal-foot" id="modal-foot"></footer>
+    </div>
+  </div>
+  <div class="ctx-menu hidden" id="ctx-menu" role="menu"></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

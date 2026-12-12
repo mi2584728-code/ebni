@@ -1,0 +1,5093 @@
+{
+ "product": {
+  "ar": "ابني",
+  "en": "Ebni"
+ },
+ "groups": [
+  {
+   "id": "G01",
+   "ar": "مساحة العمل والمشاريع",
+   "en": "Workspace and projects",
+   "count": 16
+  },
+  {
+   "id": "G02",
+   "ar": "عناصر التخطيط",
+   "en": "Layout elements",
+   "count": 20
+  },
+  {
+   "id": "G03",
+   "ar": "عناصر النصوص والوسائط",
+   "en": "Text and media elements",
+   "count": 16
+  },
+  {
+   "id": "G04",
+   "ar": "العناصر التفاعلية",
+   "en": "Interactive elements",
+   "count": 11
+  },
+  {
+   "id": "G05",
+   "ar": "اللوحة والسحب والإفلات",
+   "en": "Canvas and drag and drop",
+   "count": 20
+  },
+  {
+   "id": "G06",
+   "ar": "التحديد والتحويل",
+   "en": "Selection and transform",
+   "count": 16
+  },
+  {
+   "id": "G07",
+   "ar": "البنية والتداخل",
+   "en": "Structure and nesting",
+   "count": 12
+  },
+  {
+   "id": "G08",
+   "ar": "لوحة الطبقات",
+   "en": "Layers panel",
+   "count": 12
+  },
+  {
+   "id": "G09",
+   "ar": "التحرير المباشر للنص",
+   "en": "Inline text editing",
+   "count": 12
+  },
+  {
+   "id": "G10",
+   "ar": "الخطوط",
+   "en": "Typography",
+   "count": 20
+  },
+  {
+   "id": "G11",
+   "ar": "اللون والخلفية",
+   "en": "Colour and background",
+   "count": 14
+  },
+  {
+   "id": "G12",
+   "ar": "المسافات والأحجام",
+   "en": "Spacing and sizing",
+   "count": 18
+  },
+  {
+   "id": "G13",
+   "ar": "الحدود والتأثيرات",
+   "en": "Borders and effects",
+   "count": 18
+  },
+  {
+   "id": "G14",
+   "ar": "أنماط التخطيط",
+   "en": "Layout modes",
+   "count": 18
+  },
+  {
+   "id": "G15",
+   "ar": "نقاط التوقف والتصميم المتجاوب",
+   "en": "Breakpoints and responsive design",
+   "count": 14
+  },
+  {
+   "id": "G16",
+   "ar": "الصور والوسائط",
+   "en": "Images and media",
+   "count": 10
+  },
+  {
+   "id": "G17",
+   "ar": "الروابط والتنقّل",
+   "en": "Links and navigation",
+   "count": 10
+  },
+  {
+   "id": "G18",
+   "ar": "التراجع والسجل",
+   "en": "Undo and history",
+   "count": 10
+  },
+  {
+   "id": "G19",
+   "ar": "الحفظ والفتح والنسخ الاحتياطي",
+   "en": "Save, load and backups",
+   "count": 11
+  },
+  {
+   "id": "G20",
+   "ar": "القوالب",
+   "en": "Templates",
+   "count": 9
+  },
+  {
+   "id": "G21",
+   "ar": "التصدير والنشر",
+   "en": "Export and publish",
+   "count": 12
+  },
+  {
+   "id": "G22",
+   "ar": "هوية الصفحة",
+   "en": "Page identity",
+   "count": 7
+  },
+  {
+   "id": "G23",
+   "ar": "العربية والاتجاه",
+   "en": "Arabic and text direction",
+   "count": 13
+  },
+  {
+   "id": "G24",
+   "ar": "إمكانية الوصول",
+   "en": "Accessibility",
+   "count": 11
+  },
+  {
+   "id": "G25",
+   "ar": "اختصارات لوحة المفاتيح",
+   "en": "Keyboard shortcuts",
+   "count": 16
+  },
+  {
+   "id": "G26",
+   "ar": "تجربة المحرر",
+   "en": "Editor experience",
+   "count": 14
+  },
+  {
+   "id": "G27",
+   "ar": "مكتبة الوسائط",
+   "en": "Media library",
+   "count": 10
+  },
+  {
+   "id": "G28",
+   "ar": "بيانات الصفحة وSEO",
+   "en": "SEO and metadata",
+   "count": 10
+  },
+  {
+   "id": "G29",
+   "ar": "بلوكات جاهزة",
+   "en": "Ready-made blocks",
+   "count": 14
+  },
+  {
+   "id": "G30",
+   "ar": "النماذج والحقول",
+   "en": "Forms and fields",
+   "count": 13
+  },
+  {
+   "id": "G31",
+   "ar": "تفاعل الصفحة المصدّرة",
+   "en": "Exported page interactions",
+   "count": 8
+  },
+  {
+   "id": "G32",
+   "ar": "الكود والخيارات المتقدمة",
+   "en": "Code view and advanced",
+   "count": 10
+  },
+  {
+   "id": "G33",
+   "ar": "الفحص والتشخيص",
+   "en": "Checks and diagnostics",
+   "count": 10
+  },
+  {
+   "id": "G34",
+   "ar": "المتانة والحماية",
+   "en": "Robustness and guards",
+   "count": 9
+  },
+  {
+   "id": "G35",
+   "ar": "البداية والمساعدة",
+   "en": "Onboarding and help",
+   "count": 8
+  }
+ ],
+ "count": 452,
+ "items": [
+  {
+   "id": "F001",
+   "g": "G01",
+   "ar": "مشروع جديد من نافذة منبثقة",
+   "en": "New project from a dialog",
+   "t": {
+    "k": "cmd",
+    "id": "new-project",
+    "exp": "modal"
+   }
+  },
+  {
+   "id": "F002",
+   "g": "G01",
+   "ar": "فتح مشروع محفوظ",
+   "en": "Open a saved project",
+   "t": {
+    "k": "cmd",
+    "id": "open-project",
+    "exp": "modal"
+   }
+  },
+  {
+   "id": "F003",
+   "g": "G01",
+   "ar": "حفظ المشروع في متصفحك",
+   "en": "Save the project in the browser",
+   "t": {
+    "k": "cmd",
+    "id": "save",
+    "exp": "saved"
+   }
+  },
+  {
+   "id": "F004",
+   "g": "G01",
+   "ar": "حفظ تلقائي بعد كل تعديل",
+   "en": "Autosave after every edit",
+   "t": {
+    "k": "custom",
+    "name": "autosave"
+   }
+  },
+  {
+   "id": "F005",
+   "g": "G01",
+   "ar": "تنزيل ملف المشروع بصيغة JSON",
+   "en": "Download the project as JSON",
+   "t": {
+    "k": "cmd",
+    "id": "export-json",
+    "exp": "download"
+   }
+  },
+  {
+   "id": "F006",
+   "g": "G01",
+   "ar": "استيراد ملف مشروع",
+   "en": "Import a project file",
+   "t": {
+    "k": "cmd",
+    "id": "import-json",
+    "exp": "fileinput"
+   }
+  },
+  {
+   "id": "F007",
+   "g": "G01",
+   "ar": "تغيير اسم المشروع",
+   "en": "Rename the project",
+   "t": {
+    "k": "field",
+    "sel": "[data-key=project-name]",
+    "val": "مشروع اختبار",
+    "assert": "project.name"
+   }
+  },
+  {
+   "id": "F008",
+   "g": "G01",
+   "ar": "إحصاءات المشروع (صفحات، عناصر، صور، كلمات، حجم)",
+   "en": "Project stats (pages, elements, images, words, size)",
+   "t": {
+    "k": "custom",
+    "name": "stats"
+   }
+  },
+  {
+   "id": "F009",
+   "g": "G01",
+   "ar": "لقطة كاملة من المشروع",
+   "en": "Take a full project snapshot",
+   "t": {
+    "k": "cmd",
+    "id": "snapshot",
+    "exp": "snapshot"
+   }
+  },
+  {
+   "id": "F010",
+   "g": "G01",
+   "ar": "استعادة لقطة سابقة",
+   "en": "Restore an earlier snapshot",
+   "t": {
+    "k": "custom",
+    "name": "restore-snapshot"
+   }
+  },
+  {
+   "id": "F011",
+   "g": "G01",
+   "ar": "إضافة صفحة جديدة",
+   "en": "Add a new page",
+   "t": {
+    "k": "cmd",
+    "id": "add-page",
+    "exp": "page+"
+   }
+  },
+  {
+   "id": "F012",
+   "g": "G01",
+   "ar": "التبديل بين الصفحات",
+   "en": "Switch between pages",
+   "t": {
+    "k": "custom",
+    "name": "switch-page"
+   }
+  },
+  {
+   "id": "F013",
+   "g": "G01",
+   "ar": "تسمية الصفحة ورابطها",
+   "en": "Rename a page and its slug",
+   "t": {
+    "k": "cmd",
+    "id": "rename-page",
+    "exp": "page-renamed"
+   }
+  },
+  {
+   "id": "F014",
+   "g": "G01",
+   "ar": "حذف صفحة مع حماية الأخيرة",
+   "en": "Delete a page, guarding the last one",
+   "t": {
+    "k": "cmd",
+    "id": "delete-page",
+    "exp": "page-"
+   }
+  },
+  {
+   "id": "F015",
+   "g": "G01",
+   "ar": "لغة المشروع عربي أو إنجليزي",
+   "en": "Project language: Arabic or English",
+   "t": {
+    "k": "custom",
+    "name": "page-lang"
+   }
+  },
+  {
+   "id": "F016",
+   "g": "G01",
+   "ar": "قائمة المشاريع المحفوظة",
+   "en": "List of saved projects",
+   "t": {
+    "k": "custom",
+    "name": "projects-list"
+   }
+  },
+  {
+   "id": "F017",
+   "g": "G02",
+   "ar": "قسم (section)",
+   "en": "Section",
+   "t": {
+    "k": "palette",
+    "type": "section",
+    "sel": ".eb-section"
+   }
+  },
+  {
+   "id": "F018",
+   "g": "G02",
+   "ar": "حاوية (container)",
+   "en": "Container",
+   "t": {
+    "k": "palette",
+    "type": "container",
+    "sel": ".eb-container"
+   }
+  },
+  {
+   "id": "F019",
+   "g": "G02",
+   "ar": "صف أعمدة (row)",
+   "en": "Row",
+   "t": {
+    "k": "palette",
+    "type": "row",
+    "sel": ".eb-row"
+   }
+  },
+  {
+   "id": "F020",
+   "g": "G02",
+   "ar": "عمود (column)",
+   "en": "Column",
+   "t": {
+    "k": "palette",
+    "type": "column",
+    "sel": ".eb-col"
+   }
+  },
+  {
+   "id": "F021",
+   "g": "G02",
+   "ar": "شبكة (grid)",
+   "en": "Grid",
+   "t": {
+    "k": "palette",
+    "type": "grid",
+    "sel": ".eb-grid"
+   }
+  },
+  {
+   "id": "F022",
+   "g": "G02",
+   "ar": "عمود مرن (stack)",
+   "en": "Stack",
+   "t": {
+    "k": "palette",
+    "type": "stack",
+    "sel": ".eb-stack"
+   }
+  },
+  {
+   "id": "F023",
+   "g": "G02",
+   "ar": "كارت",
+   "en": "Card",
+   "t": {
+    "k": "palette",
+    "type": "card",
+    "sel": ".eb-card"
+   }
+  },
+  {
+   "id": "F024",
+   "g": "G02",
+   "ar": "واجهة رئيسية (hero)",
+   "en": "Hero",
+   "t": {
+    "k": "palette",
+    "type": "hero",
+    "sel": ".eb-hero"
+   }
+  },
+  {
+   "id": "F025",
+   "g": "G02",
+   "ar": "رأس صفحة (header)",
+   "en": "Header",
+   "t": {
+    "k": "palette",
+    "type": "header",
+    "sel": ".eb-header"
+   }
+  },
+  {
+   "id": "F026",
+   "g": "G02",
+   "ar": "تذييل (footer)",
+   "en": "Footer",
+   "t": {
+    "k": "palette",
+    "type": "footer",
+    "sel": ".eb-footer"
+   }
+  },
+  {
+   "id": "F027",
+   "g": "G02",
+   "ar": "شريط جانبي (aside)",
+   "en": "Sidebar",
+   "t": {
+    "k": "palette",
+    "type": "aside",
+    "sel": ".eb-aside"
+   }
+  },
+  {
+   "id": "F028",
+   "g": "G02",
+   "ar": "مسافة قابلة للضبط",
+   "en": "Adjustable spacer",
+   "t": {
+    "k": "palette",
+    "type": "spacer",
+    "sel": ".eb-spacer"
+   }
+  },
+  {
+   "id": "F029",
+   "g": "G02",
+   "ar": "فاصل أفقي",
+   "en": "Horizontal divider",
+   "t": {
+    "k": "palette",
+    "type": "divider",
+    "sel": ".eb-divider"
+   }
+  },
+  {
+   "id": "F030",
+   "g": "G02",
+   "ar": "نص الحاوية الفارغة يوجّه المستخدم",
+   "en": "Empty container shows a drop hint",
+   "t": {
+    "k": "custom",
+    "name": "container-hint"
+   }
+  },
+  {
+   "id": "F031",
+   "g": "G02",
+   "ar": "ضبط عدد أعمدة الشبكة",
+   "en": "Set the grid column count",
+   "t": {
+    "k": "prop",
+    "type": "grid",
+    "key": "cols",
+    "val": 2,
+    "sel": ".eb-grid",
+    "text": ""
+   }
+  },
+  {
+   "id": "F032",
+   "g": "G02",
+   "ar": "ضبط ارتفاع المسافة",
+   "en": "Set the spacer height",
+   "t": {
+    "k": "prop",
+    "type": "spacer",
+    "key": "height",
+    "val": 88,
+    "sel": ".eb-spacer",
+    "text": ""
+   }
+  },
+  {
+   "id": "F033",
+   "g": "G02",
+   "ar": "سحب عنصر داخل قسم",
+   "en": "Drop an element inside a section",
+   "t": {
+    "k": "custom",
+    "name": "drop-inside-section"
+   }
+  },
+  {
+   "id": "F034",
+   "g": "G02",
+   "ar": "سحب عنصر داخل عمود",
+   "en": "Drop an element inside a column",
+   "t": {
+    "k": "custom",
+    "name": "drop-inside-column"
+   }
+  },
+  {
+   "id": "F035",
+   "g": "G02",
+   "ar": "سحب عنصر داخل كارت",
+   "en": "Drop an element inside a card",
+   "t": {
+    "k": "custom",
+    "name": "drop-inside-card"
+   }
+  },
+  {
+   "id": "F036",
+   "g": "G02",
+   "ar": "سحب عنصر داخل شبكة",
+   "en": "Drop an element inside a grid",
+   "t": {
+    "k": "custom",
+    "name": "drop-inside-grid"
+   }
+  },
+  {
+   "id": "F037",
+   "g": "G03",
+   "ar": "عنوان (h1..h6)",
+   "en": "Heading (h1..h6)",
+   "t": {
+    "k": "palette",
+    "type": "heading",
+    "sel": ".eb-heading"
+   }
+  },
+  {
+   "id": "F038",
+   "g": "G03",
+   "ar": "فقرة نصية",
+   "en": "Paragraph",
+   "t": {
+    "k": "palette",
+    "type": "paragraph",
+    "sel": ".eb-text"
+   }
+  },
+  {
+   "id": "F039",
+   "g": "G03",
+   "ar": "نص منسّق بوسوم مبسطة",
+   "en": "Rich text with simple markup",
+   "t": {
+    "k": "palette",
+    "type": "richtext",
+    "sel": ".eb-richtext"
+   }
+  },
+  {
+   "id": "F040",
+   "g": "G03",
+   "ar": "شارة صغيرة",
+   "en": "Small badge",
+   "t": {
+    "k": "palette",
+    "type": "badge",
+    "sel": ".eb-badge-el"
+   }
+  },
+  {
+   "id": "F041",
+   "g": "G03",
+   "ar": "بلوك كود",
+   "en": "Code block",
+   "t": {
+    "k": "palette",
+    "type": "code",
+    "sel": ".eb-code"
+   }
+  },
+  {
+   "id": "F042",
+   "g": "G03",
+   "ar": "زر برابط",
+   "en": "Button with a link",
+   "t": {
+    "k": "palette",
+    "type": "button",
+    "sel": ".eb-btn"
+   }
+  },
+  {
+   "id": "F043",
+   "g": "G03",
+   "ar": "رابط نصي",
+   "en": "Text link",
+   "t": {
+    "k": "palette",
+    "type": "link",
+    "sel": ".eb-link"
+   }
+  },
+  {
+   "id": "F044",
+   "g": "G03",
+   "ar": "صورة",
+   "en": "Image",
+   "t": {
+    "k": "palette",
+    "type": "image",
+    "sel": ".eb-img"
+   }
+  },
+  {
+   "id": "F045",
+   "g": "G03",
+   "ar": "صورة مع تعليق",
+   "en": "Figure with a caption",
+   "t": {
+    "k": "palette",
+    "type": "figure",
+    "sel": ".eb-figure"
+   }
+  },
+  {
+   "id": "F046",
+   "g": "G03",
+   "ar": "صورة شخصية دائرية",
+   "en": "Round avatar",
+   "t": {
+    "k": "palette",
+    "type": "avatar",
+    "sel": ".eb-avatar"
+   }
+  },
+  {
+   "id": "F047",
+   "g": "G03",
+   "ar": "فيديو mp4",
+   "en": "mp4 video",
+   "t": {
+    "k": "palette",
+    "type": "video",
+    "sel": ".eb-video"
+   }
+  },
+  {
+   "id": "F048",
+   "g": "G03",
+   "ar": "تضمين خارجي (يوتيوب/خريطة)",
+   "en": "External embed (YouTube/map)",
+   "t": {
+    "k": "palette",
+    "type": "embed",
+    "sel": ".eb-embed"
+   }
+  },
+  {
+   "id": "F049",
+   "g": "G03",
+   "ar": "مشغّل صوت",
+   "en": "Audio player",
+   "t": {
+    "k": "palette",
+    "type": "audio",
+    "sel": ".eb-audio"
+   }
+  },
+  {
+   "id": "F050",
+   "g": "G03",
+   "ar": "أيقونة من مجموعة جاهزة",
+   "en": "Icon from a built-in set",
+   "t": {
+    "k": "palette",
+    "type": "icon",
+    "sel": ".eb-icon"
+   }
+  },
+  {
+   "id": "F051",
+   "g": "G03",
+   "ar": "قائمة نقطية أو مرقّمة",
+   "en": "Bulleted or numbered list",
+   "t": {
+    "k": "palette",
+    "type": "list",
+    "sel": ".eb-list"
+   }
+  },
+  {
+   "id": "F052",
+   "g": "G03",
+   "ar": "جدول بيانات",
+   "en": "Data table",
+   "t": {
+    "k": "palette",
+    "type": "table",
+    "sel": ".eb-table"
+   }
+  },
+  {
+   "id": "F053",
+   "g": "G04",
+   "ar": "شريط تنقّل",
+   "en": "Navigation bar",
+   "t": {
+    "k": "palette",
+    "type": "navbar",
+    "sel": ".eb-nav"
+   }
+  },
+  {
+   "id": "F054",
+   "g": "G04",
+   "ar": "أكورديون أسئلة",
+   "en": "Accordion",
+   "t": {
+    "k": "palette",
+    "type": "accordion",
+    "sel": ".eb-accordion"
+   }
+  },
+  {
+   "id": "F055",
+   "g": "G04",
+   "ar": "تبويبات",
+   "en": "Tabs",
+   "t": {
+    "k": "palette",
+    "type": "tabs",
+    "sel": ".eb-tabs"
+   }
+  },
+  {
+   "id": "F056",
+   "g": "G04",
+   "ar": "زر يفتح نافذة منبثقة",
+   "en": "Button that opens a modal",
+   "t": {
+    "k": "palette",
+    "type": "modal",
+    "sel": ".eb-modal-trigger"
+   }
+  },
+  {
+   "id": "F057",
+   "g": "G04",
+   "ar": "شريط تقدّم",
+   "en": "Progress bar",
+   "t": {
+    "k": "palette",
+    "type": "progress",
+    "sel": ".eb-progress"
+   }
+  },
+  {
+   "id": "F058",
+   "g": "G04",
+   "ar": "تنبيه ملوّن",
+   "en": "Coloured alert",
+   "t": {
+    "k": "palette",
+    "type": "alert",
+    "sel": ".eb-alert"
+   }
+  },
+  {
+   "id": "F059",
+   "g": "G04",
+   "ar": "روابط تواصل اجتماعي",
+   "en": "Social links",
+   "t": {
+    "k": "palette",
+    "type": "social",
+    "sel": ".eb-social"
+   }
+  },
+  {
+   "id": "F060",
+   "g": "G04",
+   "ar": "زر العودة للأعلى",
+   "en": "Back-to-top button",
+   "t": {
+    "k": "palette",
+    "type": "backtotop",
+    "sel": ".eb-top-btn"
+   }
+  },
+  {
+   "id": "F061",
+   "g": "G04",
+   "ar": "عدّاد تنازلي لموعد",
+   "en": "Countdown to a date",
+   "t": {
+    "k": "palette",
+    "type": "countdown",
+    "sel": ".eb-countdown"
+   }
+  },
+  {
+   "id": "F062",
+   "g": "G04",
+   "ar": "مربع بحث",
+   "en": "Search box",
+   "t": {
+    "k": "palette",
+    "type": "searchbox",
+    "sel": ".eb-search"
+   }
+  },
+  {
+   "id": "F063",
+   "g": "G04",
+   "ar": "زر واتساب برسالة جاهزة",
+   "en": "WhatsApp button with a prefilled message",
+   "t": {
+    "k": "palette",
+    "type": "whatsapp",
+    "sel": ".eb-btn-whatsapp"
+   }
+  },
+  {
+   "id": "F064",
+   "g": "G05",
+   "ar": "سحب عنصر من المكتبة وإفلاته",
+   "en": "Drag an element from the library and drop it",
+   "t": {
+    "k": "custom",
+    "name": "dnd-palette"
+   }
+  },
+  {
+   "id": "F065",
+   "g": "G05",
+   "ar": "خط الإفلات يوضح مكان الإدراج",
+   "en": "Drop line shows the insertion point",
+   "t": {
+    "k": "custom",
+    "name": "dnd-line"
+   }
+  },
+  {
+   "id": "F066",
+   "g": "G05",
+   "ar": "الإفلات في صفحة فارغة",
+   "en": "Drop into an empty page",
+   "t": {
+    "k": "custom",
+    "name": "dnd-root"
+   }
+  },
+  {
+   "id": "F067",
+   "g": "G05",
+   "ar": "إعادة ترتيب العناصر بالسحب",
+   "en": "Reorder elements by dragging",
+   "t": {
+    "k": "custom",
+    "name": "dnd-reorder"
+   }
+  },
+  {
+   "id": "F068",
+   "g": "G05",
+   "ar": "تكبير وتصغير اللوحة",
+   "en": "Zoom the canvas in and out",
+   "t": {
+    "k": "cmd",
+    "id": "zoom-in",
+    "exp": "zoom+"
+   }
+  },
+  {
+   "id": "F069",
+   "g": "G05",
+   "ar": "ملاءمة اللوحة للشاشة",
+   "en": "Fit the canvas to the screen",
+   "t": {
+    "k": "cmd",
+    "id": "zoom-fit",
+    "exp": "zoom-fit"
+   }
+  },
+  {
+   "id": "F070",
+   "g": "G05",
+   "ar": "إعادة التكبير إلى 100%",
+   "en": "Reset zoom to 100%",
+   "t": {
+    "k": "cmd",
+    "id": "zoom-reset",
+    "exp": "zoom-reset"
+   }
+  },
+  {
+   "id": "F071",
+   "g": "G05",
+   "ar": "شبكة خلفية للتصميم",
+   "en": "Background design grid",
+   "t": {
+    "k": "cmd",
+    "id": "toggle-grid",
+    "exp": "grid"
+   }
+  },
+  {
+   "id": "F072",
+   "g": "G05",
+   "ar": "إطار حول كل العناصر",
+   "en": "Outline every element",
+   "t": {
+    "k": "cmd",
+    "id": "toggle-outline",
+    "exp": "outline"
+   }
+  },
+  {
+   "id": "F073",
+   "g": "G05",
+   "ar": "تأكيد المحاذاة للشبكة",
+   "en": "Snap to grid toggle",
+   "t": {
+    "k": "cmd",
+    "id": "toggle-snap",
+    "exp": "snap"
+   }
+  },
+  {
+   "id": "F074",
+   "g": "G05",
+   "ar": "عرض مقاس الصفحة الحالي",
+   "en": "Show the current page size",
+   "t": {
+    "k": "custom",
+    "name": "stage-size"
+   }
+  },
+  {
+   "id": "F075",
+   "g": "G05",
+   "ar": "عرض عدد عناصر الصفحة",
+   "en": "Show the element count",
+   "t": {
+    "k": "custom",
+    "name": "status-count"
+   }
+  },
+  {
+   "id": "F076",
+   "g": "G05",
+   "ar": "شريط الحالة يعرض العنصر المحدد",
+   "en": "Status bar shows the selected element",
+   "t": {
+    "k": "custom",
+    "name": "status-selection"
+   }
+  },
+  {
+   "id": "F077",
+   "g": "G05",
+   "ar": "النقر على مساحة فارغة يلغي التحديد",
+   "en": "Clicking empty space deselects",
+   "t": {
+    "k": "custom",
+    "name": "deselect-empty"
+   }
+  },
+  {
+   "id": "F078",
+   "g": "G05",
+   "ar": "تحديد عدة عناصر بالضغط على Shift",
+   "en": "Shift-click multi-select",
+   "t": {
+    "k": "custom",
+    "name": "multi-select"
+   }
+  },
+  {
+   "id": "F079",
+   "g": "G05",
+   "ar": "الانتقال إلى العنصر المحدد",
+   "en": "Scroll to the selected element",
+   "t": {
+    "k": "custom",
+    "name": "scroll-to-node"
+   }
+  },
+  {
+   "id": "F080",
+   "g": "G05",
+   "ar": "مقبض سحب لكل عنصر",
+   "en": "Every element is draggable",
+   "t": {
+    "k": "custom",
+    "name": "node-draggable"
+   }
+  },
+  {
+   "id": "F081",
+   "g": "G05",
+   "ar": "التنقّل بين نقاط التوقف يغيّر عرض اللوحة",
+   "en": "Switching breakpoints changes canvas width",
+   "t": {
+    "k": "custom",
+    "name": "bp-width"
+   }
+  },
+  {
+   "id": "F082",
+   "g": "G05",
+   "ar": "التمرير الأفقي للوحة الأوسع من الشاشة",
+   "en": "Horizontal scroll for a wide canvas",
+   "t": {
+    "k": "custom",
+    "name": "canvas-scroll"
+   }
+  },
+  {
+   "id": "F083",
+   "g": "G05",
+   "ar": "تلميح الصفحة الفارغة",
+   "en": "Empty page hint",
+   "t": {
+    "k": "custom",
+    "name": "empty-hint"
+   }
+  },
+  {
+   "id": "F084",
+   "g": "G06",
+   "ar": "النقر يحدد العنصر",
+   "en": "Click selects an element",
+   "t": {
+    "k": "custom",
+    "name": "click-select"
+   }
+  },
+  {
+   "id": "F085",
+   "g": "G06",
+   "ar": "إطار تحديد واضح",
+   "en": "Clear selection outline",
+   "t": {
+    "k": "custom",
+    "name": "selection-outline"
+   }
+  },
+  {
+   "id": "F086",
+   "g": "G06",
+   "ar": "شارة باسم نوع العنصر المحدد",
+   "en": "Badge with the selected element type",
+   "t": {
+    "k": "custom",
+    "name": "selection-badge"
+   }
+  },
+  {
+   "id": "F087",
+   "g": "G06",
+   "ar": "ثمانية مقابض لتغيير الحجم",
+   "en": "Eight resize handles",
+   "t": {
+    "k": "custom",
+    "name": "resize-handles"
+   }
+  },
+  {
+   "id": "F088",
+   "g": "G06",
+   "ar": "تغيير العرض بالسحب",
+   "en": "Change width by dragging",
+   "t": {
+    "k": "custom",
+    "name": "resize-width"
+   }
+  },
+  {
+   "id": "F089",
+   "g": "G06",
+   "ar": "تغيير الارتفاع بالسحب",
+   "en": "Change height by dragging",
+   "t": {
+    "k": "custom",
+    "name": "resize-height"
+   }
+  },
+  {
+   "id": "F090",
+   "g": "G06",
+   "ar": "قراءة المقاس أثناء السحب",
+   "en": "Live size readout while dragging",
+   "t": {
+    "k": "custom",
+    "name": "resize-readout"
+   }
+  },
+  {
+   "id": "F091",
+   "g": "G06",
+   "ar": "تحريك العنصر بالأسهم",
+   "en": "Nudge the element with arrow keys",
+   "t": {
+    "k": "key",
+    "combo": "arrowdown",
+    "exp": "nudge"
+   }
+  },
+  {
+   "id": "F092",
+   "g": "G06",
+   "ar": "تحريك أسرع بـ Shift",
+   "en": "Faster nudge with Shift",
+   "t": {
+    "k": "key",
+    "combo": "shift+arrowdown",
+    "exp": "nudge10"
+   }
+  },
+  {
+   "id": "F093",
+   "g": "G06",
+   "ar": "حذف العنصر المحدد",
+   "en": "Delete the selected element",
+   "t": {
+    "k": "key",
+    "combo": "delete",
+    "exp": "delete"
+   }
+  },
+  {
+   "id": "F094",
+   "g": "G06",
+   "ar": "تكرار العنصر",
+   "en": "Duplicate the element",
+   "t": {
+    "k": "cmd",
+    "id": "duplicate",
+    "exp": "duplicate"
+   }
+  },
+  {
+   "id": "F095",
+   "g": "G06",
+   "ar": "نسخ العنصر ولصقه",
+   "en": "Copy and paste an element",
+   "t": {
+    "k": "custom",
+    "name": "copy-paste"
+   }
+  },
+  {
+   "id": "F096",
+   "g": "G06",
+   "ar": "قفل العنصر يمنع تعديله",
+   "en": "Locking an element blocks edits",
+   "t": {
+    "k": "custom",
+    "name": "lock-guard"
+   }
+  },
+  {
+   "id": "F097",
+   "g": "G06",
+   "ar": "إخفاء العنصر مع بقائه في الشجرة",
+   "en": "Hide an element but keep it in the tree",
+   "t": {
+    "k": "cmd",
+    "id": "toggle-hidden",
+    "exp": "hidden"
+   }
+  },
+  {
+   "id": "F098",
+   "g": "G06",
+   "ar": "تحديد الكل",
+   "en": "Select all",
+   "t": {
+    "k": "cmd",
+    "id": "select-all",
+    "exp": "select-all"
+   }
+  },
+  {
+   "id": "F099",
+   "g": "G06",
+   "ar": "إلغاء التحديد بمفتاح Escape",
+   "en": "Deselect with Escape",
+   "t": {
+    "k": "key",
+    "combo": "escape",
+    "exp": "deselect"
+   }
+  },
+  {
+   "id": "F100",
+   "g": "G07",
+   "ar": "إدخال عنصر داخل العنصر الذي قبله",
+   "en": "Nest an element into its previous sibling",
+   "t": {
+    "k": "cmd",
+    "id": "indent",
+    "exp": "indent"
+   }
+  },
+  {
+   "id": "F101",
+   "g": "G07",
+   "ar": "إخراج عنصر من الأب",
+   "en": "Lift an element out of its parent",
+   "t": {
+    "k": "cmd",
+    "id": "outdent",
+    "exp": "outdent"
+   }
+  },
+  {
+   "id": "F102",
+   "g": "G07",
+   "ar": "تحريك لأعلى",
+   "en": "Move up",
+   "t": {
+    "k": "cmd",
+    "id": "move-up",
+    "exp": "move-up"
+   }
+  },
+  {
+   "id": "F103",
+   "g": "G07",
+   "ar": "تحريك لأسفل",
+   "en": "Move down",
+   "t": {
+    "k": "cmd",
+    "id": "move-down",
+    "exp": "move-down"
+   }
+  },
+  {
+   "id": "F104",
+   "g": "G07",
+   "ar": "إرسال إلى البداية",
+   "en": "Move to the start",
+   "t": {
+    "k": "cmd",
+    "id": "move-first",
+    "exp": "move-first"
+   }
+  },
+  {
+   "id": "F105",
+   "g": "G07",
+   "ar": "إرسال إلى النهاية",
+   "en": "Move to the end",
+   "t": {
+    "k": "cmd",
+    "id": "move-last",
+    "exp": "move-last"
+   }
+  },
+  {
+   "id": "F106",
+   "g": "G07",
+   "ar": "منع نقل العنصر داخل نفسه",
+   "en": "Prevent moving an element into itself",
+   "t": {
+    "k": "custom",
+    "name": "no-self-nest"
+   }
+  },
+  {
+   "id": "F107",
+   "g": "G07",
+   "ar": "العناصر النصية لا تقبل أبناء",
+   "en": "Text elements reject children",
+   "t": {
+    "k": "custom",
+    "name": "leaf-no-children"
+   }
+  },
+  {
+   "id": "F108",
+   "g": "G07",
+   "ar": "الحاويات تُكتشف تلقائيًا",
+   "en": "Containers are detected automatically",
+   "t": {
+    "k": "custom",
+    "name": "container-detect"
+   }
+  },
+  {
+   "id": "F109",
+   "g": "G07",
+   "ar": "شجرة متعددة المستويات",
+   "en": "Multi-level tree",
+   "t": {
+    "k": "custom",
+    "name": "deep-tree"
+   }
+  },
+  {
+   "id": "F110",
+   "g": "G07",
+   "ar": "الحفاظ على ترتيب الأبناء بعد السحب",
+   "en": "Child order survives a drag",
+   "t": {
+    "k": "custom",
+    "name": "order-after-drag"
+   }
+  },
+  {
+   "id": "F111",
+   "g": "G07",
+   "ar": "إدراج عنصر بعد العنصر المحدد",
+   "en": "Insert right after the selected element",
+   "t": {
+    "k": "custom",
+    "name": "insert-after"
+   }
+  },
+  {
+   "id": "F112",
+   "g": "G08",
+   "ar": "شجرة الطبقات تعرض كل العناصر",
+   "en": "Layers tree lists every element",
+   "t": {
+    "k": "custom",
+    "name": "layers-list"
+   }
+  },
+  {
+   "id": "F113",
+   "g": "G08",
+   "ar": "الاختيار من الطبقات يحدد على اللوحة",
+   "en": "Selecting in layers selects on canvas",
+   "t": {
+    "k": "custom",
+    "name": "layers-select"
+   }
+  },
+  {
+   "id": "F114",
+   "g": "G08",
+   "ar": "طي وفتح أبناء الطبقة",
+   "en": "Collapse and expand layer children",
+   "t": {
+    "k": "custom",
+    "name": "layers-collapse"
+   }
+  },
+  {
+   "id": "F115",
+   "g": "G08",
+   "ar": "أيقونة لكل نوع عنصر",
+   "en": "Icon per element type",
+   "t": {
+    "k": "custom",
+    "name": "layers-icon"
+   }
+  },
+  {
+   "id": "F116",
+   "g": "G08",
+   "ar": "إخفاء من الطبقات",
+   "en": "Hide from the layers panel",
+   "t": {
+    "k": "custom",
+    "name": "layers-hide"
+   }
+  },
+  {
+   "id": "F117",
+   "g": "G08",
+   "ar": "قفل من الطبقات",
+   "en": "Lock from the layers panel",
+   "t": {
+    "k": "custom",
+    "name": "layers-lock"
+   }
+  },
+  {
+   "id": "F118",
+   "g": "G08",
+   "ar": "حذف من الطبقات",
+   "en": "Delete from the layers panel",
+   "t": {
+    "k": "custom",
+    "name": "layers-delete"
+   }
+  },
+  {
+   "id": "F119",
+   "g": "G08",
+   "ar": "إعادة الترتيب بالسحب في الطبقات",
+   "en": "Reorder by dragging in layers",
+   "t": {
+    "k": "custom",
+    "name": "layers-drag"
+   }
+  },
+  {
+   "id": "F120",
+   "g": "G08",
+   "ar": "تمييز الطبقة المحددة",
+   "en": "Highlight the selected layer",
+   "t": {
+    "k": "custom",
+    "name": "layers-highlight"
+   }
+  },
+  {
+   "id": "F121",
+   "g": "G08",
+   "ar": "العناصر المخفية تظهر مشطوبة",
+   "en": "Hidden elements are struck through",
+   "t": {
+    "k": "custom",
+    "name": "layers-strikethrough"
+   }
+  },
+  {
+   "id": "F122",
+   "g": "G08",
+   "ar": "العناصر المقفلة بلون تحذيري",
+   "en": "Locked elements show a warning colour",
+   "t": {
+    "k": "custom",
+    "name": "layers-locked-color"
+   }
+  },
+  {
+   "id": "F123",
+   "g": "G08",
+   "ar": "تسمية الطبقة من لوحة الخصائص",
+   "en": "Name a layer from the properties panel",
+   "t": {
+    "k": "custom",
+    "name": "layer-name"
+   }
+  },
+  {
+   "id": "F124",
+   "g": "G09",
+   "ar": "النقر المزدوج يبدأ التحرير",
+   "en": "Double-click starts editing",
+   "t": {
+    "k": "custom",
+    "name": "edit-start"
+   }
+  },
+  {
+   "id": "F125",
+   "g": "G09",
+   "ar": "Enter يحفظ النص",
+   "en": "Enter commits the text",
+   "t": {
+    "k": "custom",
+    "name": "edit-enter"
+   }
+  },
+  {
+   "id": "F126",
+   "g": "G09",
+   "ar": "Escape ينهي التحرير",
+   "en": "Escape ends editing",
+   "t": {
+    "k": "custom",
+    "name": "edit-escape"
+   }
+  },
+  {
+   "id": "F127",
+   "g": "G09",
+   "ar": "النص يُحفظ في العنصر",
+   "en": "The text is saved on the element",
+   "t": {
+    "k": "custom",
+    "name": "edit-save"
+   }
+  },
+  {
+   "id": "F128",
+   "g": "G09",
+   "ar": "تحرير عنوان",
+   "en": "Edit a heading",
+   "t": {
+    "k": "custom",
+    "name": "edit-heading"
+   }
+  },
+  {
+   "id": "F129",
+   "g": "G09",
+   "ar": "تحرير فقرة",
+   "en": "Edit a paragraph",
+   "t": {
+    "k": "custom",
+    "name": "edit-paragraph"
+   }
+  },
+  {
+   "id": "F130",
+   "g": "G09",
+   "ar": "تحرير نص زر",
+   "en": "Edit a button label",
+   "t": {
+    "k": "custom",
+    "name": "edit-button"
+   }
+  },
+  {
+   "id": "F131",
+   "g": "G09",
+   "ar": "تحرير رابط نصي",
+   "en": "Edit a link label",
+   "t": {
+    "k": "custom",
+    "name": "edit-link"
+   }
+  },
+  {
+   "id": "F132",
+   "g": "G09",
+   "ar": "تحرير شارة",
+   "en": "Edit a badge",
+   "t": {
+    "k": "custom",
+    "name": "edit-badge"
+   }
+  },
+  {
+   "id": "F133",
+   "g": "G09",
+   "ar": "تحرير نص منسّق مع الحفاظ على الوسوم",
+   "en": "Edit rich text keeping its markup",
+   "t": {
+    "k": "custom",
+    "name": "edit-richtext"
+   }
+  },
+  {
+   "id": "F134",
+   "g": "G09",
+   "ar": "إزالة contenteditable بعد الحفظ",
+   "en": "contenteditable is removed after commit",
+   "t": {
+    "k": "custom",
+    "name": "edit-cleanup"
+   }
+  },
+  {
+   "id": "F135",
+   "g": "G09",
+   "ar": "التحرير يدخل في سجل التراجع",
+   "en": "Editing enters the undo history",
+   "t": {
+    "k": "custom",
+    "name": "edit-history"
+   }
+  },
+  {
+   "id": "F136",
+   "g": "G10",
+   "ar": "نوع الخط (خطوط عربية وإنجليزية)",
+   "en": "Font family (Arabic and Latin stacks)",
+   "t": {
+    "k": "style",
+    "key": "fontFamily",
+    "val": "tajawal",
+    "exp": "font-family:\"Tajawal\""
+   }
+  },
+  {
+   "id": "F137",
+   "g": "G10",
+   "ar": "حجم الخط",
+   "en": "Font size",
+   "t": {
+    "k": "style",
+    "key": "fontSize",
+    "val": "31",
+    "exp": "font-size:31px"
+   }
+  },
+  {
+   "id": "F138",
+   "g": "G10",
+   "ar": "سُمك الخط",
+   "en": "Font weight",
+   "t": {
+    "k": "style",
+    "key": "fontWeight",
+    "val": "800",
+    "exp": "font-weight:800"
+   }
+  },
+  {
+   "id": "F139",
+   "g": "G10",
+   "ar": "نمط مائل",
+   "en": "Italic style",
+   "t": {
+    "k": "style",
+    "key": "fontStyle",
+    "val": "italic",
+    "exp": "font-style:italic"
+   }
+  },
+  {
+   "id": "F140",
+   "g": "G10",
+   "ar": "ارتفاع السطر",
+   "en": "Line height",
+   "t": {
+    "k": "style",
+    "key": "lineHeight",
+    "val": "1.9",
+    "exp": "line-height:1.9"
+   }
+  },
+  {
+   "id": "F141",
+   "g": "G10",
+   "ar": "تباعد الحروف",
+   "en": "Letter spacing",
+   "t": {
+    "k": "style",
+    "key": "letterSpacing",
+    "val": "1.5",
+    "exp": "letter-spacing:1.5px"
+   }
+  },
+  {
+   "id": "F142",
+   "g": "G10",
+   "ar": "تباعد الكلمات",
+   "en": "Word spacing",
+   "t": {
+    "k": "style",
+    "key": "wordSpacing",
+    "val": "3",
+    "exp": "word-spacing:3px"
+   }
+  },
+  {
+   "id": "F143",
+   "g": "G10",
+   "ar": "محاذاة النص",
+   "en": "Text alignment",
+   "t": {
+    "k": "style",
+    "key": "textAlign",
+    "val": "center",
+    "exp": "text-align:center"
+   }
+  },
+  {
+   "id": "F144",
+   "g": "G10",
+   "ar": "تحويل حالة الحروف",
+   "en": "Text transform",
+   "t": {
+    "k": "style",
+    "key": "textTransform",
+    "val": "uppercase",
+    "exp": "text-transform:uppercase"
+   }
+  },
+  {
+   "id": "F145",
+   "g": "G10",
+   "ar": "زخرفة النص",
+   "en": "Text decoration",
+   "t": {
+    "k": "style",
+    "key": "textDecoration",
+    "val": "underline",
+    "exp": "text-decoration:underline"
+   }
+  },
+  {
+   "id": "F146",
+   "g": "G10",
+   "ar": "لون النص",
+   "en": "Text colour",
+   "t": {
+    "k": "style",
+    "key": "color",
+    "val": "#b91c1c",
+    "exp": "color:#b91c1c"
+   }
+  },
+  {
+   "id": "F147",
+   "g": "G10",
+   "ar": "ظل النص",
+   "en": "Text shadow",
+   "t": {
+    "k": "style",
+    "key": "textShadow",
+    "val": "0 2px 8px rgba(0,0,0,.35)",
+    "exp": "text-shadow:0 2px 8px rgba(0,0,0,.35)"
+   }
+  },
+  {
+   "id": "F148",
+   "g": "G10",
+   "ar": "إزاحة السطر الأول",
+   "en": "Text indent",
+   "t": {
+    "k": "style",
+    "key": "textIndent",
+    "val": "24",
+    "exp": "text-indent:24px"
+   }
+  },
+  {
+   "id": "F149",
+   "g": "G10",
+   "ar": "التفاف المسافات",
+   "en": "White space handling",
+   "t": {
+    "k": "style",
+    "key": "whiteSpace",
+    "val": "nowrap",
+    "exp": "white-space:nowrap"
+   }
+  },
+  {
+   "id": "F150",
+   "g": "G10",
+   "ar": "فيضان النص بالنقاط",
+   "en": "Text overflow with ellipsis",
+   "t": {
+    "k": "style",
+    "key": "textOverflow",
+    "val": "ellipsis",
+    "exp": "text-overflow:ellipsis"
+   }
+  },
+  {
+   "id": "F151",
+   "g": "G10",
+   "ar": "اتجاه النص لكل عنصر",
+   "en": "Per-element text direction",
+   "t": {
+    "k": "style",
+    "key": "direction",
+    "val": "ltr",
+    "exp": "direction:ltr"
+   }
+  },
+  {
+   "id": "F152",
+   "g": "G10",
+   "ar": "أرقام جدولية",
+   "en": "Tabular numerals",
+   "t": {
+    "k": "style",
+    "key": "fontVariantNumeric",
+    "val": "tabular-nums",
+    "exp": "font-variant-numeric:tabular-nums"
+   }
+  },
+  {
+   "id": "F153",
+   "g": "G10",
+   "ar": "توازن النص",
+   "en": "Balanced text wrapping",
+   "t": {
+    "k": "style",
+    "key": "textWrap",
+    "val": "balance",
+    "exp": "text-wrap:balance"
+   }
+  },
+  {
+   "id": "F154",
+   "g": "G10",
+   "ar": "حدّ عدد الأسطر",
+   "en": "Clamp the number of lines",
+   "t": {
+    "k": "style",
+    "key": "lineClamp",
+    "val": "2",
+    "exp": "-webkit-line-clamp:2"
+   }
+  },
+  {
+   "id": "F155",
+   "g": "G10",
+   "ar": "محاذاة رأسية للنص",
+   "en": "Vertical alignment",
+   "t": {
+    "k": "style",
+    "key": "verticalAlign",
+    "val": "middle",
+    "exp": "vertical-align:middle"
+   }
+  },
+  {
+   "id": "F156",
+   "g": "G11",
+   "ar": "لون الخلفية",
+   "en": "Background colour",
+   "t": {
+    "k": "style",
+    "key": "backgroundColor",
+    "val": "#fef3c7",
+    "exp": "background-color:#fef3c7"
+   }
+  },
+  {
+   "id": "F157",
+   "g": "G11",
+   "ar": "تدرّج جاهز",
+   "en": "Ready-made gradient",
+   "t": {
+    "k": "style",
+    "key": "backgroundGradient",
+    "val": "ocean",
+    "exp": "background-image:linear-gradient(135deg, #0ea5e9, #6366f1)"
+   }
+  },
+  {
+   "id": "F158",
+   "g": "G11",
+   "ar": "صورة خلفية",
+   "en": "Background image",
+   "t": {
+    "k": "style",
+    "key": "backgroundImage",
+    "val": "https://example.com/a.png",
+    "exp": "background-image:url(\"https://example.com/a.png\")"
+   }
+  },
+  {
+   "id": "F159",
+   "g": "G11",
+   "ar": "حجم الخلفية",
+   "en": "Background size",
+   "t": {
+    "k": "style",
+    "key": "backgroundSize",
+    "val": "cover",
+    "exp": "background-size:cover"
+   }
+  },
+  {
+   "id": "F160",
+   "g": "G11",
+   "ar": "موضع الخلفية",
+   "en": "Background position",
+   "t": {
+    "k": "style",
+    "key": "backgroundPosition",
+    "val": "top left",
+    "exp": "background-position:top left"
+   }
+  },
+  {
+   "id": "F161",
+   "g": "G11",
+   "ar": "تكرار الخلفية",
+   "en": "Background repeat",
+   "t": {
+    "k": "style",
+    "key": "backgroundRepeat",
+    "val": "no-repeat",
+    "exp": "background-repeat:no-repeat"
+   }
+  },
+  {
+   "id": "F162",
+   "g": "G11",
+   "ar": "دمج الخلفية",
+   "en": "Background blend mode",
+   "t": {
+    "k": "style",
+    "key": "backgroundBlendMode",
+    "val": "multiply",
+    "exp": "background-blend-mode:multiply"
+   }
+  },
+  {
+   "id": "F163",
+   "g": "G11",
+   "ar": "شفافية العنصر",
+   "en": "Element opacity",
+   "t": {
+    "k": "style",
+    "key": "opacity",
+    "val": "0.6",
+    "exp": "opacity:0.6"
+   }
+  },
+  {
+   "id": "F164",
+   "g": "G11",
+   "ar": "دمج العنصر مع ما تحته",
+   "en": "Element blend mode",
+   "t": {
+    "k": "style",
+    "key": "mixBlendMode",
+    "val": "screen",
+    "exp": "mix-blend-mode:screen"
+   }
+  },
+  {
+   "id": "F165",
+   "g": "G11",
+   "ar": "لون التمييز للحقول",
+   "en": "Accent colour for form fields",
+   "t": {
+    "k": "style",
+    "key": "accentColor",
+    "val": "#16a34a",
+    "exp": "accent-color:#16a34a"
+   }
+  },
+  {
+   "id": "F166",
+   "g": "G11",
+   "ar": "لون مؤشر الكتابة",
+   "en": "Caret colour",
+   "t": {
+    "k": "style",
+    "key": "caretColor",
+    "val": "#7c3aed",
+    "exp": "caret-color:#7c3aed"
+   }
+  },
+  {
+   "id": "F167",
+   "g": "G11",
+   "ar": "لوحة ألوان جاهزة من ٣٠ لونًا",
+   "en": "Built-in palette of 30 colours",
+   "t": {
+    "k": "custom",
+    "name": "palette-strip"
+   }
+  },
+  {
+   "id": "F168",
+   "g": "G11",
+   "ar": "إدخال كود اللون يدويًا",
+   "en": "Type a colour code by hand",
+   "t": {
+    "k": "custom",
+    "name": "color-hex"
+   }
+  },
+  {
+   "id": "F169",
+   "g": "G11",
+   "ar": "مسح اللون لإرجاع الافتراضي",
+   "en": "Clear a colour to fall back to the default",
+   "t": {
+    "k": "custom",
+    "name": "color-clear"
+   }
+  },
+  {
+   "id": "F170",
+   "g": "G12",
+   "ar": "حشو من كل الجهات",
+   "en": "Padding on all sides",
+   "t": {
+    "k": "style",
+    "key": "padding",
+    "val": "24",
+    "exp": "padding:24px"
+   }
+  },
+  {
+   "id": "F171",
+   "g": "G12",
+   "ar": "حشو أعلى",
+   "en": "Padding top",
+   "t": {
+    "k": "style",
+    "key": "paddingTop",
+    "val": "12",
+    "exp": "padding-top:12px"
+   }
+  },
+  {
+   "id": "F172",
+   "g": "G12",
+   "ar": "حشو يمين",
+   "en": "Padding right",
+   "t": {
+    "k": "style",
+    "key": "paddingRight",
+    "val": "14",
+    "exp": "padding-right:14px"
+   }
+  },
+  {
+   "id": "F173",
+   "g": "G12",
+   "ar": "حشو أسفل",
+   "en": "Padding bottom",
+   "t": {
+    "k": "style",
+    "key": "paddingBottom",
+    "val": "18",
+    "exp": "padding-bottom:18px"
+   }
+  },
+  {
+   "id": "F174",
+   "g": "G12",
+   "ar": "حشو يسار",
+   "en": "Padding left",
+   "t": {
+    "k": "style",
+    "key": "paddingLeft",
+    "val": "16",
+    "exp": "padding-left:16px"
+   }
+  },
+  {
+   "id": "F175",
+   "g": "G12",
+   "ar": "هامش من كل الجهات",
+   "en": "Margin on all sides",
+   "t": {
+    "k": "style",
+    "key": "margin",
+    "val": "10",
+    "exp": "margin:10px"
+   }
+  },
+  {
+   "id": "F176",
+   "g": "G12",
+   "ar": "هامش أعلى",
+   "en": "Margin top",
+   "t": {
+    "k": "style",
+    "key": "marginTop",
+    "val": "22",
+    "exp": "margin-top:22px"
+   }
+  },
+  {
+   "id": "F177",
+   "g": "G12",
+   "ar": "هامش أسفل",
+   "en": "Margin bottom",
+   "t": {
+    "k": "style",
+    "key": "marginBottom",
+    "val": "8",
+    "exp": "margin-bottom:8px"
+   }
+  },
+  {
+   "id": "F178",
+   "g": "G12",
+   "ar": "مسافة بين العناصر",
+   "en": "Gap between children",
+   "t": {
+    "k": "style",
+    "key": "gap",
+    "val": "18",
+    "exp": "gap:18px"
+   }
+  },
+  {
+   "id": "F179",
+   "g": "G12",
+   "ar": "مسافة الصفوف",
+   "en": "Row gap",
+   "t": {
+    "k": "style",
+    "key": "rowGap",
+    "val": "12",
+    "exp": "row-gap:12px"
+   }
+  },
+  {
+   "id": "F180",
+   "g": "G12",
+   "ar": "مسافة الأعمدة",
+   "en": "Column gap",
+   "t": {
+    "k": "style",
+    "key": "columnGap",
+    "val": "20",
+    "exp": "column-gap:20px"
+   }
+  },
+  {
+   "id": "F181",
+   "g": "G12",
+   "ar": "عرض العنصر",
+   "en": "Element width",
+   "t": {
+    "k": "style",
+    "key": "width",
+    "val": "320",
+    "exp": "width:320px"
+   }
+  },
+  {
+   "id": "F182",
+   "g": "G12",
+   "ar": "ارتفاع العنصر",
+   "en": "Element height",
+   "t": {
+    "k": "style",
+    "key": "height",
+    "val": "180",
+    "exp": "height:180px"
+   }
+  },
+  {
+   "id": "F183",
+   "g": "G12",
+   "ar": "أقصى عرض",
+   "en": "Maximum width",
+   "t": {
+    "k": "style",
+    "key": "maxWidth",
+    "val": "640",
+    "exp": "max-width:640px"
+   }
+  },
+  {
+   "id": "F184",
+   "g": "G12",
+   "ar": "أقل ارتفاع",
+   "en": "Minimum height",
+   "t": {
+    "k": "style",
+    "key": "minHeight",
+    "val": "120",
+    "exp": "min-height:120px"
+   }
+  },
+  {
+   "id": "F185",
+   "g": "G12",
+   "ar": "نسبة العرض للارتفاع",
+   "en": "Aspect ratio",
+   "t": {
+    "k": "style",
+    "key": "aspectRatio",
+    "val": "1 / 1",
+    "exp": "aspect-ratio:1 / 1"
+   }
+  },
+  {
+   "id": "F186",
+   "g": "G12",
+   "ar": "حساب الصندوق",
+   "en": "Box sizing",
+   "t": {
+    "k": "style",
+    "key": "boxSizing",
+    "val": "content-box",
+    "exp": "box-sizing:content-box"
+   }
+  },
+  {
+   "id": "F187",
+   "g": "G12",
+   "ar": "ملاءمة الصورة داخل إطارها",
+   "en": "Image fit inside its box",
+   "t": {
+    "k": "style",
+    "key": "objectFit",
+    "val": "contain",
+    "exp": "object-fit:contain"
+   }
+  },
+  {
+   "id": "F188",
+   "g": "G13",
+   "ar": "سُمك الحد",
+   "en": "Border width",
+   "t": {
+    "k": "style",
+    "key": "borderWidth",
+    "val": "3",
+    "exp": "border-width:3px"
+   }
+  },
+  {
+   "id": "F189",
+   "g": "G13",
+   "ar": "نمط الحد",
+   "en": "Border style",
+   "t": {
+    "k": "style",
+    "key": "borderStyle",
+    "val": "dashed",
+    "exp": "border-style:dashed"
+   }
+  },
+  {
+   "id": "F190",
+   "g": "G13",
+   "ar": "لون الحد",
+   "en": "Border colour",
+   "t": {
+    "k": "style",
+    "key": "borderColor",
+    "val": "#0f766e",
+    "exp": "border-color:#0f766e"
+   }
+  },
+  {
+   "id": "F191",
+   "g": "G13",
+   "ar": "استدارة الزوايا",
+   "en": "Corner radius",
+   "t": {
+    "k": "style",
+    "key": "borderRadius",
+    "val": "18",
+    "exp": "border-radius:18px"
+   }
+  },
+  {
+   "id": "F192",
+   "g": "G13",
+   "ar": "زاوية أعلى البداية",
+   "en": "Top-start corner radius",
+   "t": {
+    "k": "style",
+    "key": "borderTopLeftRadius",
+    "val": "4",
+    "exp": "border-start-start-radius:4px"
+   }
+  },
+  {
+   "id": "F193",
+   "g": "G13",
+   "ar": "زاوية أعلى النهاية",
+   "en": "Top-end corner radius",
+   "t": {
+    "k": "style",
+    "key": "borderTopRightRadius",
+    "val": "6",
+    "exp": "border-start-end-radius:6px"
+   }
+  },
+  {
+   "id": "F194",
+   "g": "G13",
+   "ar": "زاوية أسفل البداية",
+   "en": "Bottom-start corner radius",
+   "t": {
+    "k": "style",
+    "key": "borderBottomLeftRadius",
+    "val": "8",
+    "exp": "border-end-start-radius:8px"
+   }
+  },
+  {
+   "id": "F195",
+   "g": "G13",
+   "ar": "زاوية أسفل النهاية",
+   "en": "Bottom-end corner radius",
+   "t": {
+    "k": "style",
+    "key": "borderBottomRightRadius",
+    "val": "10",
+    "exp": "border-end-end-radius:10px"
+   }
+  },
+  {
+   "id": "F196",
+   "g": "G13",
+   "ar": "إطار خارجي",
+   "en": "Outline",
+   "t": {
+    "k": "style",
+    "key": "outline",
+    "val": "2px dashed currentColor",
+    "exp": "outline:2px dashed currentColor"
+   }
+  },
+  {
+   "id": "F197",
+   "g": "G13",
+   "ar": "مسافة الإطار",
+   "en": "Outline offset",
+   "t": {
+    "k": "style",
+    "key": "outlineOffset",
+    "val": "4",
+    "exp": "outline-offset:4px"
+   }
+  },
+  {
+   "id": "F198",
+   "g": "G13",
+   "ar": "ظل من قائمة جاهزة",
+   "en": "Shadow from a preset list",
+   "t": {
+    "k": "style",
+    "key": "boxShadow",
+    "val": "lg",
+    "exp": "box-shadow:0 18px 48px"
+   }
+  },
+  {
+   "id": "F199",
+   "g": "G13",
+   "ar": "ظل داخلي",
+   "en": "Inset shadow",
+   "t": {
+    "k": "style",
+    "key": "boxShadow",
+    "val": "inset",
+    "exp": "box-shadow:inset 0 1px 2px"
+   }
+  },
+  {
+   "id": "F200",
+   "g": "G13",
+   "ar": "فلتر على العنصر",
+   "en": "Filter on the element",
+   "t": {
+    "k": "style",
+    "key": "filter",
+    "val": "grayscale(1)",
+    "exp": "filter:grayscale(1)"
+   }
+  },
+  {
+   "id": "F201",
+   "g": "G13",
+   "ar": "ضباب خلفي",
+   "en": "Backdrop blur",
+   "t": {
+    "k": "style",
+    "key": "backdropFilter",
+    "val": "blur(10px)",
+    "exp": "backdrop-filter:blur(10px)"
+   }
+  },
+  {
+   "id": "F202",
+   "g": "G13",
+   "ar": "تحويل العنصر",
+   "en": "Transform the element",
+   "t": {
+    "k": "style",
+    "key": "transform",
+    "val": "rotate(-2deg)",
+    "exp": "transform:rotate(-2deg)"
+   }
+  },
+  {
+   "id": "F203",
+   "g": "G13",
+   "ar": "انتقال ناعم للتغييرات",
+   "en": "Smooth transition on changes",
+   "t": {
+    "k": "style",
+    "key": "transition",
+    "val": "all .3s ease",
+    "exp": "transition:all .3s ease"
+   }
+  },
+  {
+   "id": "F204",
+   "g": "G13",
+   "ar": "شكل المؤشر",
+   "en": "Cursor shape",
+   "t": {
+    "k": "style",
+    "key": "cursor",
+    "val": "pointer",
+    "exp": "cursor:pointer"
+   }
+  },
+  {
+   "id": "F205",
+   "g": "G13",
+   "ar": "عزل الطبقة",
+   "en": "Layer isolation",
+   "t": {
+    "k": "style",
+    "key": "isolation",
+    "val": "isolate",
+    "exp": "isolation:isolate"
+   }
+  },
+  {
+   "id": "F206",
+   "g": "G14",
+   "ar": "نوع العرض",
+   "en": "Display mode",
+   "t": {
+    "k": "style",
+    "key": "display",
+    "val": "flex",
+    "exp": "display:flex"
+   }
+  },
+  {
+   "id": "F207",
+   "g": "G14",
+   "ar": "اتجاه العناصر",
+   "en": "Flex direction",
+   "t": {
+    "k": "style",
+    "key": "flexDirection",
+    "val": "column",
+    "exp": "flex-direction:column"
+   }
+  },
+  {
+   "id": "F208",
+   "g": "G14",
+   "ar": "التفاف العناصر",
+   "en": "Flex wrap",
+   "t": {
+    "k": "style",
+    "key": "flexWrap",
+    "val": "wrap",
+    "exp": "flex-wrap:wrap"
+   }
+  },
+  {
+   "id": "F209",
+   "g": "G14",
+   "ar": "توزيع أفقي",
+   "en": "Justify content",
+   "t": {
+    "k": "style",
+    "key": "justifyContent",
+    "val": "space-between",
+    "exp": "justify-content:space-between"
+   }
+  },
+  {
+   "id": "F210",
+   "g": "G14",
+   "ar": "محاذاة رأسية",
+   "en": "Align items",
+   "t": {
+    "k": "style",
+    "key": "alignItems",
+    "val": "center",
+    "exp": "align-items:center"
+   }
+  },
+  {
+   "id": "F211",
+   "g": "G14",
+   "ar": "محاذاة المحتوى",
+   "en": "Align content",
+   "t": {
+    "k": "style",
+    "key": "alignContent",
+    "val": "space-between",
+    "exp": "align-content:space-between"
+   }
+  },
+  {
+   "id": "F212",
+   "g": "G14",
+   "ar": "محاذاة العنصر داخل الأب",
+   "en": "Align self",
+   "t": {
+    "k": "style",
+    "key": "alignSelf",
+    "val": "flex-end",
+    "exp": "align-self:flex-end"
+   }
+  },
+  {
+   "id": "F213",
+   "g": "G14",
+   "ar": "تمدد العنصر",
+   "en": "Flex grow",
+   "t": {
+    "k": "style",
+    "key": "flexGrow",
+    "val": "2",
+    "exp": "flex-grow:2"
+   }
+  },
+  {
+   "id": "F214",
+   "g": "G14",
+   "ar": "انكماش العنصر",
+   "en": "Flex shrink",
+   "t": {
+    "k": "style",
+    "key": "flexShrink",
+    "val": "0",
+    "exp": "flex-shrink:0"
+   }
+  },
+  {
+   "id": "F215",
+   "g": "G14",
+   "ar": "أساس العنصر",
+   "en": "Flex basis",
+   "t": {
+    "k": "style",
+    "key": "flexBasis",
+    "val": "240px",
+    "exp": "flex-basis:240px"
+   }
+  },
+  {
+   "id": "F216",
+   "g": "G14",
+   "ar": "ترتيب العنصر",
+   "en": "Element order",
+   "t": {
+    "k": "style",
+    "key": "order",
+    "val": "3",
+    "exp": "order:3"
+   }
+  },
+  {
+   "id": "F217",
+   "g": "G14",
+   "ar": "أعمدة الشبكة",
+   "en": "Grid template columns",
+   "t": {
+    "k": "style",
+    "key": "gridTemplateColumns",
+    "val": "repeat(2, 1fr)",
+    "exp": "grid-template-columns:repeat(2, 1fr)"
+   }
+  },
+  {
+   "id": "F218",
+   "g": "G14",
+   "ar": "تدفق الشبكة",
+   "en": "Grid auto flow",
+   "t": {
+    "k": "style",
+    "key": "gridAutoFlow",
+    "val": "column",
+    "exp": "grid-auto-flow:column"
+   }
+  },
+  {
+   "id": "F219",
+   "g": "G14",
+   "ar": "التموضع المطلق",
+   "en": "Absolute positioning",
+   "t": {
+    "k": "style",
+    "key": "position",
+    "val": "absolute",
+    "exp": "position:absolute"
+   }
+  },
+  {
+   "id": "F220",
+   "g": "G14",
+   "ar": "الإزاحة من أعلى",
+   "en": "Offset from the top",
+   "t": {
+    "k": "style",
+    "key": "top",
+    "val": "12",
+    "exp": "top:12px"
+   }
+  },
+  {
+   "id": "F221",
+   "g": "G14",
+   "ar": "طبقة العنصر",
+   "en": "Z-index",
+   "t": {
+    "k": "style",
+    "key": "zIndex",
+    "val": "5",
+    "exp": "z-index:5"
+   }
+  },
+  {
+   "id": "F222",
+   "g": "G14",
+   "ar": "الفيضان",
+   "en": "Overflow",
+   "t": {
+    "k": "style",
+    "key": "overflow",
+    "val": "hidden",
+    "exp": "overflow:hidden"
+   }
+  },
+  {
+   "id": "F223",
+   "g": "G14",
+   "ar": "لوحة التخطيط السريع (محاذاة واتجاه وحجم)",
+   "en": "Quick layout panel (align, direction, size)",
+   "t": {
+    "k": "custom",
+    "name": "layout-quick"
+   }
+  },
+  {
+   "id": "F224",
+   "g": "G15",
+   "ar": "التبديل إلى سطح المكتب",
+   "en": "Switch to desktop",
+   "t": {
+    "k": "cmd",
+    "id": "bp-desktop",
+    "exp": "bp-desktop"
+   }
+  },
+  {
+   "id": "F225",
+   "g": "G15",
+   "ar": "التبديل إلى التابلت",
+   "en": "Switch to tablet",
+   "t": {
+    "k": "cmd",
+    "id": "bp-tablet",
+    "exp": "bp-tablet"
+   }
+  },
+  {
+   "id": "F226",
+   "g": "G15",
+   "ar": "التبديل إلى الموبايل",
+   "en": "Switch to phone",
+   "t": {
+    "k": "cmd",
+    "id": "bp-phone",
+    "exp": "bp-phone"
+   }
+  },
+  {
+   "id": "F227",
+   "g": "G15",
+   "ar": "عرض لوحة التابلت 820px",
+   "en": "Tablet canvas is 820px wide",
+   "t": {
+    "k": "custom",
+    "name": "bp-tablet-width"
+   }
+  },
+  {
+   "id": "F228",
+   "g": "G15",
+   "ar": "عرض لوحة الموبايل 420px",
+   "en": "Phone canvas is 420px wide",
+   "t": {
+    "k": "custom",
+    "name": "bp-phone-width"
+   }
+  },
+  {
+   "id": "F229",
+   "g": "G15",
+   "ar": "قيمة مخصّصة لنقطة توقف",
+   "en": "A value overrides one breakpoint only",
+   "t": {
+    "k": "custom",
+    "name": "bp-override-only"
+   }
+  },
+  {
+   "id": "F230",
+   "g": "G15",
+   "ar": "شارة «موروثة» للقيم غير المخصّصة",
+   "en": "Inherited badge for values without an override",
+   "t": {
+    "k": "custom",
+    "name": "bp-inherited-badge"
+   }
+  },
+  {
+   "id": "F231",
+   "g": "G15",
+   "ar": "تصفير قيمة نقطة واحدة",
+   "en": "Reset a single breakpoint value",
+   "t": {
+    "k": "custom",
+    "name": "bp-reset-one"
+   }
+  },
+  {
+   "id": "F232",
+   "g": "G15",
+   "ar": "تصفير كل تخصيصات نقطة التوقف",
+   "en": "Clear every override for a breakpoint",
+   "t": {
+    "k": "custom",
+    "name": "bp-clear-all"
+   }
+  },
+  {
+   "id": "F233",
+   "g": "G15",
+   "ar": "عدّاد الخصائص لكل نقطة",
+   "en": "Property count per breakpoint",
+   "t": {
+    "k": "custom",
+    "name": "bp-counts"
+   }
+  },
+  {
+   "id": "F234",
+   "g": "G15",
+   "ar": "media query للتابلت في التصدير",
+   "en": "Tablet media query in the export",
+   "t": {
+    "k": "custom",
+    "name": "export-media-tablet"
+   }
+  },
+  {
+   "id": "F235",
+   "g": "G15",
+   "ar": "media query للموبايل في التصدير",
+   "en": "Phone media query in the export",
+   "t": {
+    "k": "custom",
+    "name": "export-media-phone"
+   }
+  },
+  {
+   "id": "F236",
+   "g": "G15",
+   "ar": "حجم خط مختلف لكل نقطة",
+   "en": "Different font size per breakpoint",
+   "t": {
+    "k": "custom",
+    "name": "bp-fontsize"
+   }
+  },
+  {
+   "id": "F237",
+   "g": "G15",
+   "ar": "إخفاء عنصر على الموبايل فقط",
+   "en": "Hide an element on phone only",
+   "t": {
+    "k": "custom",
+    "name": "bp-hide-phone"
+   }
+  },
+  {
+   "id": "F238",
+   "g": "G16",
+   "ar": "رفع صورة من جهازك",
+   "en": "Upload an image from your device",
+   "t": {
+    "k": "custom",
+    "name": "upload-image"
+   }
+  },
+  {
+   "id": "F239",
+   "g": "G16",
+   "ar": "إضافة صورة برابط",
+   "en": "Add an image by URL",
+   "t": {
+    "k": "custom",
+    "name": "image-url"
+   }
+  },
+  {
+   "id": "F240",
+   "g": "G16",
+   "ar": "مكتبة الوسائط المرفوعة",
+   "en": "Library of uploaded media",
+   "t": {
+    "k": "custom",
+    "name": "assets-list"
+   }
+  },
+  {
+   "id": "F241",
+   "g": "G16",
+   "ar": "حقل النص البديل للصورة",
+   "en": "Alt text field for images",
+   "t": {
+    "k": "prop",
+    "type": "image",
+    "key": "alt",
+    "val": "صورة تجريبية",
+    "sel": ".eb-img",
+    "text": ""
+   }
+  },
+  {
+   "id": "F242",
+   "g": "G16",
+   "ar": "ملاءمة الصورة",
+   "en": "Image fit mode",
+   "t": {
+    "k": "prop",
+    "type": "image",
+    "key": "fit",
+    "val": "contain",
+    "sel": ".eb-img",
+    "text": ""
+   }
+  },
+  {
+   "id": "F243",
+   "g": "G16",
+   "ar": "تعليق تحت الصورة",
+   "en": "Caption under the image",
+   "t": {
+    "k": "prop",
+    "type": "figure",
+    "key": "caption",
+    "val": "تعليق جديد",
+    "sel": "figcaption",
+    "text": "تعليق جديد"
+   }
+  },
+  {
+   "id": "F244",
+   "g": "G16",
+   "ar": "معاينة الصورة داخل لوحة الخصائص",
+   "en": "Image preview inside the properties panel",
+   "t": {
+    "k": "custom",
+    "name": "image-preview"
+   }
+  },
+  {
+   "id": "F245",
+   "g": "G16",
+   "ar": "صورة الخلفية من المكتبة",
+   "en": "Background image from the library",
+   "t": {
+    "k": "custom",
+    "name": "bg-image-asset"
+   }
+  },
+  {
+   "id": "F246",
+   "g": "G16",
+   "ar": "حجم الصورة الأقصى ٤ ميجابايت",
+   "en": "Image size limit of 4 MB",
+   "t": {
+    "k": "custom",
+    "name": "upload-limit"
+   }
+  },
+  {
+   "id": "F247",
+   "g": "G16",
+   "ar": "رفض الملفات غير المصوّرة",
+   "en": "Reject non-image files",
+   "t": {
+    "k": "custom",
+    "name": "upload-type"
+   }
+  },
+  {
+   "id": "F248",
+   "g": "G17",
+   "ar": "حقل رابط للزر",
+   "en": "Link field on a button",
+   "t": {
+    "k": "prop",
+    "type": "button",
+    "key": "href",
+    "val": "https://example.com/x",
+    "sel": ".eb-btn",
+    "text": ""
+   }
+  },
+  {
+   "id": "F249",
+   "g": "G17",
+   "ar": "فتح الرابط في نافذة جديدة",
+   "en": "Open a link in a new tab",
+   "t": {
+    "k": "prop",
+    "type": "button",
+    "key": "target",
+    "val": true,
+    "sel": ".eb-btn",
+    "text": ""
+   }
+  },
+  {
+   "id": "F250",
+   "g": "G17",
+   "ar": "شكل الزر (ممتلئ/محدد/شفاف)",
+   "en": "Button variant (solid/outline/ghost)",
+   "t": {
+    "k": "prop",
+    "type": "button",
+    "key": "variant",
+    "val": "outline",
+    "sel": ".eb-btn",
+    "text": ""
+   }
+  },
+  {
+   "id": "F251",
+   "g": "G17",
+   "ar": "حقل رابط للنص",
+   "en": "Link field on text",
+   "t": {
+    "k": "prop",
+    "type": "link",
+    "key": "href",
+    "val": "#contact",
+    "sel": ".eb-link",
+    "text": ""
+   }
+  },
+  {
+   "id": "F252",
+   "g": "G17",
+   "ar": "روابط شريط التنقّل",
+   "en": "Navbar link list",
+   "t": {
+    "k": "prop",
+    "type": "navbar",
+    "key": "links",
+    "val": "أ | #a\nب | #b",
+    "sel": ".eb-nav-links",
+    "text": "أ"
+   }
+  },
+  {
+   "id": "F253",
+   "g": "G17",
+   "ar": "شريط تنقّل ثابت أعلى الصفحة",
+   "en": "Sticky navbar",
+   "t": {
+    "k": "custom",
+    "name": "navbar-sticky"
+   }
+  },
+  {
+   "id": "F254",
+   "g": "G17",
+   "ar": "روابط المراسي داخل الصفحة",
+   "en": "In-page anchor links",
+   "t": {
+    "k": "custom",
+    "name": "anchor-link"
+   }
+  },
+  {
+   "id": "F255",
+   "g": "G17",
+   "ar": "رقم واتساب ورسالة جاهزة",
+   "en": "WhatsApp number and prefilled message",
+   "t": {
+    "k": "custom",
+    "name": "whatsapp-link"
+   }
+  },
+  {
+   "id": "F256",
+   "g": "G17",
+   "ar": "رابط البحث في مربع البحث",
+   "en": "Search box action URL",
+   "t": {
+    "k": "prop",
+    "type": "searchbox",
+    "key": "action",
+    "val": "/search",
+    "sel": ".eb-search",
+    "text": ""
+   }
+  },
+  {
+   "id": "F257",
+   "g": "G17",
+   "ar": "روابط التواصل في التذييل",
+   "en": "Social links in the footer",
+   "t": {
+    "k": "custom",
+    "name": "footer-social"
+   }
+  },
+  {
+   "id": "F258",
+   "g": "G18",
+   "ar": "تراجع عن آخر خطوة",
+   "en": "Undo the last change",
+   "t": {
+    "k": "cmd",
+    "id": "undo",
+    "exp": "undo"
+   }
+  },
+  {
+   "id": "F259",
+   "g": "G18",
+   "ar": "إعادة ما تم التراجع عنه",
+   "en": "Redo an undone change",
+   "t": {
+    "k": "cmd",
+    "id": "redo",
+    "exp": "redo"
+   }
+  },
+  {
+   "id": "F260",
+   "g": "G18",
+   "ar": "سجل يحفظ حتى ٨٠ خطوة",
+   "en": "History keeps up to 80 steps",
+   "t": {
+    "k": "custom",
+    "name": "history-limit"
+   }
+  },
+  {
+   "id": "F261",
+   "g": "G18",
+   "ar": "أمر جديد يمسح سجل الإعادة",
+   "en": "A new change clears the redo stack",
+   "t": {
+    "k": "custom",
+    "name": "redo-cleared"
+   }
+  },
+  {
+   "id": "F262",
+   "g": "G18",
+   "ar": "تغيير التنسيق يدخل السجل",
+   "en": "Style changes enter the history",
+   "t": {
+    "k": "custom",
+    "name": "history-style"
+   }
+  },
+  {
+   "id": "F263",
+   "g": "G18",
+   "ar": "النقل يدخل السجل",
+   "en": "Moves enter the history",
+   "t": {
+    "k": "custom",
+    "name": "history-move"
+   }
+  },
+  {
+   "id": "F264",
+   "g": "G18",
+   "ar": "الحذف يدخل السجل",
+   "en": "Deletes enter the history",
+   "t": {
+    "k": "custom",
+    "name": "history-delete"
+   }
+  },
+  {
+   "id": "F265",
+   "g": "G18",
+   "ar": "التراجع يعيد النص القديم",
+   "en": "Undo restores the previous text",
+   "t": {
+    "k": "custom",
+    "name": "history-text"
+   }
+  },
+  {
+   "id": "F266",
+   "g": "G18",
+   "ar": "التراجع يعيد الصفحة المحذوفة",
+   "en": "Undo restores a deleted page",
+   "t": {
+    "k": "custom",
+    "name": "history-page"
+   }
+  },
+  {
+   "id": "F267",
+   "g": "G18",
+   "ar": "لا تراجع عندما لا يوجد ما يُتراجع عنه",
+   "en": "Undo does nothing when the stack is empty",
+   "t": {
+    "k": "custom",
+    "name": "undo-empty"
+   }
+  },
+  {
+   "id": "F268",
+   "g": "G19",
+   "ar": "حفظ يدوي بزر",
+   "en": "Manual save button",
+   "t": {
+    "k": "cmd",
+    "id": "save",
+    "exp": "saved"
+   }
+  },
+  {
+   "id": "F269",
+   "g": "G19",
+   "ar": "مؤشر حالة الحفظ",
+   "en": "Save-state indicator",
+   "t": {
+    "k": "custom",
+    "name": "save-indicator"
+   }
+  },
+  {
+   "id": "F270",
+   "g": "G19",
+   "ar": "استعادة آخر مشروع عند إعادة الفتح",
+   "en": "Reopen the last project on reload",
+   "t": {
+    "k": "custom",
+    "name": "reload-last"
+   }
+  },
+  {
+   "id": "F271",
+   "g": "G19",
+   "ar": "فتح مشروع من القائمة",
+   "en": "Open a project from the list",
+   "t": {
+    "k": "custom",
+    "name": "open-project-row"
+   }
+  },
+  {
+   "id": "F272",
+   "g": "G19",
+   "ar": "حذف مشروع محفوظ",
+   "en": "Delete a saved project",
+   "t": {
+    "k": "custom",
+    "name": "delete-project"
+   }
+  },
+  {
+   "id": "F273",
+   "g": "G19",
+   "ar": "تنزيل نسخة JSON",
+   "en": "Download a JSON backup",
+   "t": {
+    "k": "cmd",
+    "id": "export-json",
+    "exp": "download"
+   }
+  },
+  {
+   "id": "F274",
+   "g": "G19",
+   "ar": "استيراد نسخة JSON",
+   "en": "Import a JSON backup",
+   "t": {
+    "k": "custom",
+    "name": "import-json"
+   }
+  },
+  {
+   "id": "F275",
+   "g": "G19",
+   "ar": "اسم المشروع داخل الملف",
+   "en": "Project name inside the file",
+   "t": {
+    "k": "custom",
+    "name": "project-name-in-file"
+   }
+  },
+  {
+   "id": "F276",
+   "g": "G19",
+   "ar": "رابط الصفحة (slug) يُستخدم في اسم الملف",
+   "en": "Page slug is used for the file name",
+   "t": {
+    "k": "custom",
+    "name": "page-slug"
+   }
+  },
+  {
+   "id": "F277",
+   "g": "G19",
+   "ar": "لقطة مشروع باسم وتاريخ",
+   "en": "Named snapshot with a date",
+   "t": {
+    "k": "cmd",
+    "id": "snapshot",
+    "exp": "snapshot"
+   }
+  },
+  {
+   "id": "F278",
+   "g": "G19",
+   "ar": "حفظ تلقائي عند إخفاء التبويب",
+   "en": "Save when the tab is hidden",
+   "t": {
+    "k": "custom",
+    "name": "save-on-hide"
+   }
+  },
+  {
+   "id": "F279",
+   "g": "G20",
+   "ar": "قالب صفحة هبوط عربية",
+   "en": "Arabic landing template",
+   "t": {
+    "k": "custom",
+    "name": "tpl-landing"
+   }
+  },
+  {
+   "id": "F280",
+   "g": "G20",
+   "ar": "قالب بورتفوليو",
+   "en": "Portfolio template",
+   "t": {
+    "k": "custom",
+    "name": "tpl-portfolio"
+   }
+  },
+  {
+   "id": "F281",
+   "g": "G20",
+   "ar": "قالب مطعم أو كافيه",
+   "en": "Restaurant template",
+   "t": {
+    "k": "custom",
+    "name": "tpl-restaurant"
+   }
+  },
+  {
+   "id": "F282",
+   "g": "G20",
+   "ar": "قالب مقال",
+   "en": "Article template",
+   "t": {
+    "k": "custom",
+    "name": "tpl-article"
+   }
+  },
+  {
+   "id": "F283",
+   "g": "G20",
+   "ar": "قالب سيرة ذاتية",
+   "en": "CV template",
+   "t": {
+    "k": "custom",
+    "name": "tpl-cv"
+   }
+  },
+  {
+   "id": "F284",
+   "g": "G20",
+   "ar": "قالب هبوط إنجليزي",
+   "en": "English landing template",
+   "t": {
+    "k": "custom",
+    "name": "tpl-en"
+   }
+  },
+  {
+   "id": "F285",
+   "g": "G20",
+   "ar": "قالب دعوة فعالية",
+   "en": "Event template",
+   "t": {
+    "k": "custom",
+    "name": "tpl-event"
+   }
+  },
+  {
+   "id": "F286",
+   "g": "G20",
+   "ar": "قالب صفحة منتج",
+   "en": "Product template",
+   "t": {
+    "k": "custom",
+    "name": "tpl-product"
+   }
+  },
+  {
+   "id": "F287",
+   "g": "G20",
+   "ar": "القالب يضبط لغة الصفحة واتجاهها",
+   "en": "A template sets the page language and direction",
+   "t": {
+    "k": "custom",
+    "name": "tpl-lang"
+   }
+  },
+  {
+   "id": "F288",
+   "g": "G21",
+   "ar": "نافذة تصدير بخيارات",
+   "en": "Export dialog with options",
+   "t": {
+    "k": "cmd",
+    "id": "export-html",
+    "exp": "modal"
+   }
+  },
+  {
+   "id": "F289",
+   "g": "G21",
+   "ar": "تنزيل صفحة HTML واحدة",
+   "en": "Download a single HTML page",
+   "t": {
+    "k": "custom",
+    "name": "export-download"
+   }
+  },
+  {
+   "id": "F290",
+   "g": "G21",
+   "ar": "كود منسّق قابل للقراءة",
+   "en": "Readable formatted code",
+   "t": {
+    "k": "custom",
+    "name": "export-pretty"
+   }
+  },
+  {
+   "id": "F291",
+   "g": "G21",
+   "ar": "تصدير بدون سكربت التفاعل",
+   "en": "Export without the interaction script",
+   "t": {
+    "k": "custom",
+    "name": "export-no-runtime"
+   }
+  },
+  {
+   "id": "F292",
+   "g": "G21",
+   "ar": "تصدير كل الصفحات",
+   "en": "Export every page",
+   "t": {
+    "k": "custom",
+    "name": "export-all"
+   }
+  },
+  {
+   "id": "F293",
+   "g": "G21",
+   "ar": "اسم ملف من رابط الصفحة",
+   "en": "File name from the page slug",
+   "t": {
+    "k": "custom",
+    "name": "export-filename"
+   }
+  },
+  {
+   "id": "F294",
+   "g": "G21",
+   "ar": "فتح الصفحة في تبويب جديد",
+   "en": "Open the page in a new tab",
+   "t": {
+    "k": "cmd",
+    "id": "publish",
+    "exp": "publish"
+   }
+  },
+  {
+   "id": "F295",
+   "g": "G21",
+   "ar": "معاينة داخل المحرر",
+   "en": "Preview inside the editor",
+   "t": {
+    "k": "cmd",
+    "id": "preview",
+    "exp": "preview"
+   }
+  },
+  {
+   "id": "F296",
+   "g": "G21",
+   "ar": "معاينة بمقاسات الأجهزة",
+   "en": "Preview at device widths",
+   "t": {
+    "k": "custom",
+    "name": "preview-devices"
+   }
+  },
+  {
+   "id": "F297",
+   "g": "G21",
+   "ar": "وسوم meta في الملف المصدّر",
+   "en": "Meta tags in the exported file",
+   "t": {
+    "k": "custom",
+    "name": "export-meta"
+   }
+  },
+  {
+   "id": "F298",
+   "g": "G21",
+   "ar": "روابط الخطوط في الملف المصدّر",
+   "en": "Font links in the exported file",
+   "t": {
+    "k": "custom",
+    "name": "export-fonts"
+   }
+  },
+  {
+   "id": "F299",
+   "g": "G21",
+   "ar": "ملف يعمل بدون خادم أو مكتبات",
+   "en": "A file that works with no server or libraries",
+   "t": {
+    "k": "custom",
+    "name": "export-standalone"
+   }
+  },
+  {
+   "id": "F300",
+   "g": "G22",
+   "ar": "اللون الأساسي",
+   "en": "Primary colour",
+   "t": {
+    "k": "custom",
+    "name": "theme-primary"
+   }
+  },
+  {
+   "id": "F301",
+   "g": "G22",
+   "ar": "لون النص على الأساسي",
+   "en": "Text colour on the primary",
+   "t": {
+    "k": "custom",
+    "name": "theme-primary-text"
+   }
+  },
+  {
+   "id": "F302",
+   "g": "G22",
+   "ar": "لون النص الثانوي",
+   "en": "Muted text colour",
+   "t": {
+    "k": "custom",
+    "name": "theme-muted"
+   }
+  },
+  {
+   "id": "F303",
+   "g": "G22",
+   "ar": "لون السطوح",
+   "en": "Surface colour",
+   "t": {
+    "k": "custom",
+    "name": "theme-surface"
+   }
+  },
+  {
+   "id": "F304",
+   "g": "G22",
+   "ar": "خط الصفحة",
+   "en": "Page font",
+   "t": {
+    "k": "custom",
+    "name": "theme-font"
+   }
+  },
+  {
+   "id": "F305",
+   "g": "G22",
+   "ar": "استدارة عامة",
+   "en": "Global radius",
+   "t": {
+    "k": "custom",
+    "name": "theme-radius"
+   }
+  },
+  {
+   "id": "F306",
+   "g": "G22",
+   "ar": "عرض الحاوية",
+   "en": "Container width",
+   "t": {
+    "k": "custom",
+    "name": "theme-container"
+   }
+  },
+  {
+   "id": "F307",
+   "g": "G23",
+   "ar": "الواجهة عربية RTL افتراضيًا",
+   "en": "Arabic RTL interface by default",
+   "t": {
+    "k": "custom",
+    "name": "rtl-default"
+   }
+  },
+  {
+   "id": "F308",
+   "g": "G23",
+   "ar": "تبديل لغة الواجهة عربي/إنجليزي",
+   "en": "Switch interface language ar/en",
+   "t": {
+    "k": "cmd",
+    "id": "toggle-lang",
+    "exp": "lang"
+   }
+  },
+  {
+   "id": "F309",
+   "g": "G23",
+   "ar": "أسماء العناصر تتبع لغة الواجهة",
+   "en": "Element names follow the interface language",
+   "t": {
+    "k": "custom",
+    "name": "palette-lang"
+   }
+  },
+  {
+   "id": "F310",
+   "g": "G23",
+   "ar": "لغة الصفحة عربي أو إنجليزي",
+   "en": "Page language ar or en",
+   "t": {
+    "k": "custom",
+    "name": "page-lang"
+   }
+  },
+  {
+   "id": "F311",
+   "g": "G23",
+   "ar": "اتجاه اللوحة يتبع لغة الصفحة",
+   "en": "Canvas direction follows the page language",
+   "t": {
+    "k": "custom",
+    "name": "canvas-dir"
+   }
+  },
+  {
+   "id": "F312",
+   "g": "G23",
+   "ar": "اتجاه الصفحة في الملف المصدّر",
+   "en": "Direction in the exported file",
+   "t": {
+    "k": "custom",
+    "name": "export-dir"
+   }
+  },
+  {
+   "id": "F313",
+   "g": "G23",
+   "ar": "زوايا منطقية (بداية/نهاية) بدل يمين/يسار",
+   "en": "Logical corners (start/end) instead of left/right",
+   "t": {
+    "k": "custom",
+    "name": "logical-radius"
+   }
+  },
+  {
+   "id": "F314",
+   "g": "G23",
+   "ar": "محاذاة تبدأ وتنتهي حسب الاتجاه",
+   "en": "Start and end alignment follow direction",
+   "t": {
+    "k": "custom",
+    "name": "align-start-end"
+   }
+  },
+  {
+   "id": "F315",
+   "g": "G23",
+   "ar": "خطوط عربية آمنة",
+   "en": "Arabic-safe font stacks",
+   "t": {
+    "k": "custom",
+    "name": "arabic-fonts"
+   }
+  },
+  {
+   "id": "F316",
+   "g": "G23",
+   "ar": "الأرقام واللاتينية داخل نص عربي",
+   "en": "Numbers and Latin text inside Arabic",
+   "t": {
+    "k": "custom",
+    "name": "bidi-mixed"
+   }
+  },
+  {
+   "id": "F317",
+   "g": "G23",
+   "ar": "سمة lang على عنصر html",
+   "en": "lang attribute on the html element",
+   "t": {
+    "k": "custom",
+    "name": "html-lang"
+   }
+  },
+  {
+   "id": "F318",
+   "g": "G23",
+   "ar": "النصوص الافتراضية للعناصر بالعربية",
+   "en": "Default element copy in Arabic",
+   "t": {
+    "k": "custom",
+    "name": "default-ar-copy"
+   }
+  },
+  {
+   "id": "F319",
+   "g": "G23",
+   "ar": "تسمية الأزرار بلغتين في لوحة الخصائص",
+   "en": "Panel labels in both languages",
+   "t": {
+    "k": "custom",
+    "name": "panel-bilingual"
+   }
+  },
+  {
+   "id": "F320",
+   "g": "G24",
+   "ar": "أدوار ARIA في التنقّل والتبويبات والأكورديون",
+   "en": "ARIA roles on nav, tabs and accordion",
+   "t": {
+    "k": "custom",
+    "name": "aria-roles"
+   }
+  },
+  {
+   "id": "F321",
+   "g": "G24",
+   "ar": "aria-expanded على الأكورديون",
+   "en": "aria-expanded on the accordion",
+   "t": {
+    "k": "custom",
+    "name": "aria-expanded"
+   }
+  },
+  {
+   "id": "F322",
+   "g": "G24",
+   "ar": "نص مخفي لقارئ الشاشة في الواجهة",
+   "en": "Screen-reader-only text in the interface",
+   "t": {
+    "k": "custom",
+    "name": "sr-only"
+   }
+  },
+  {
+   "id": "F323",
+   "g": "G24",
+   "ar": "نافذة الحوار معلّمة كـ modal",
+   "en": "Dialog marked as modal",
+   "t": {
+    "k": "custom",
+    "name": "dialog-modal"
+   }
+  },
+  {
+   "id": "F324",
+   "g": "G24",
+   "ar": "تركيز واضح على كل زر",
+   "en": "Visible focus ring on every button",
+   "t": {
+    "k": "custom",
+    "name": "focus-ring"
+   }
+  },
+  {
+   "id": "F325",
+   "g": "G24",
+   "ar": "تنقّل بلوحة المفاتيح بين عناصر المكتبة",
+   "en": "Keyboard navigation through the library",
+   "t": {
+    "k": "custom",
+    "name": "keyboard-tabs"
+   }
+  },
+  {
+   "id": "F326",
+   "g": "G24",
+   "ar": "زر إصلاح مباشر لكل مشكلة",
+   "en": "A direct fix button for each issue",
+   "t": {
+    "k": "custom",
+    "name": "check-fix"
+   }
+  },
+  {
+   "id": "F327",
+   "g": "G24",
+   "ar": "إصلاح النص البديل بضغطة",
+   "en": "Fix missing alt text in one click",
+   "t": {
+    "k": "custom",
+    "name": "fix-alt"
+   }
+  },
+  {
+   "id": "F328",
+   "g": "G24",
+   "ar": "فحص النص البديل للصور",
+   "en": "Alt-text check",
+   "t": {
+    "k": "check",
+    "id": "alt-missing",
+    "setup": "img-no-alt"
+   }
+  },
+  {
+   "id": "F329",
+   "g": "G24",
+   "ar": "فحص ترتيب العناوين",
+   "en": "Heading order check",
+   "t": {
+    "k": "check",
+    "id": "heading-order",
+    "setup": "no-h1"
+   }
+  },
+  {
+   "id": "F330",
+   "g": "G24",
+   "ar": "فحص تباين الألوان",
+   "en": "Colour contrast check",
+   "t": {
+    "k": "check",
+    "id": "contrast-low",
+    "setup": "low-contrast"
+   }
+  },
+  {
+   "id": "F331",
+   "g": "G25",
+   "ar": "Ctrl+Z للتراجع",
+   "en": "Ctrl+Z to undo",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+z",
+    "exp": "undo"
+   }
+  },
+  {
+   "id": "F332",
+   "g": "G25",
+   "ar": "Ctrl+Y للإعادة",
+   "en": "Ctrl+Y to redo",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+y",
+    "exp": "redo"
+   }
+  },
+  {
+   "id": "F333",
+   "g": "G25",
+   "ar": "Ctrl+S للحفظ",
+   "en": "Ctrl+S to save",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+s",
+    "exp": "saved"
+   }
+  },
+  {
+   "id": "F334",
+   "g": "G25",
+   "ar": "Ctrl+D للتكرار",
+   "en": "Ctrl+D to duplicate",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+d",
+    "exp": "duplicate"
+   }
+  },
+  {
+   "id": "F335",
+   "g": "G25",
+   "ar": "Delete للحذف",
+   "en": "Delete to remove",
+   "t": {
+    "k": "key",
+    "combo": "delete",
+    "exp": "delete"
+   }
+  },
+  {
+   "id": "F336",
+   "g": "G25",
+   "ar": "Ctrl+C للنسخ",
+   "en": "Ctrl+C to copy",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+c",
+    "exp": "copy"
+   }
+  },
+  {
+   "id": "F337",
+   "g": "G25",
+   "ar": "Ctrl+V للصق",
+   "en": "Ctrl+V to paste",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+v",
+    "exp": "paste"
+   }
+  },
+  {
+   "id": "F338",
+   "g": "G25",
+   "ar": "Ctrl+A لتحديد الكل",
+   "en": "Ctrl+A to select all",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+a",
+    "exp": "select-all"
+   }
+  },
+  {
+   "id": "F339",
+   "g": "G25",
+   "ar": "Escape لإلغاء التحديد",
+   "en": "Escape to deselect",
+   "t": {
+    "k": "key",
+    "combo": "escape",
+    "exp": "deselect"
+   }
+  },
+  {
+   "id": "F340",
+   "g": "G25",
+   "ar": "Ctrl+P للمعاينة",
+   "en": "Ctrl+P to preview",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+p",
+    "exp": "preview"
+   }
+  },
+  {
+   "id": "F341",
+   "g": "G25",
+   "ar": "Ctrl+E للتصدير",
+   "en": "Ctrl+E to export",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+e",
+    "exp": "export"
+   }
+  },
+  {
+   "id": "F342",
+   "g": "G25",
+   "ar": "Ctrl+G لشبكة الخلفية",
+   "en": "Ctrl+G for the grid",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+g",
+    "exp": "grid"
+   }
+  },
+  {
+   "id": "F343",
+   "g": "G25",
+   "ar": "Ctrl+1/2/3 لنقاط التوقف",
+   "en": "Ctrl+1/2/3 for breakpoints",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+2",
+    "exp": "bp-tablet"
+   }
+  },
+  {
+   "id": "F344",
+   "g": "G25",
+   "ar": "Ctrl+0 لملاءمة الشاشة",
+   "en": "Ctrl+0 to fit the screen",
+   "t": {
+    "k": "key",
+    "combo": "ctrl+0",
+    "exp": "zoom-fit"
+   }
+  },
+  {
+   "id": "F345",
+   "g": "G25",
+   "ar": "Alt+السهم لتحريك العنصر",
+   "en": "Alt+Arrow to move an element",
+   "t": {
+    "k": "key",
+    "combo": "alt+arrowup",
+    "exp": "move-up"
+   }
+  },
+  {
+   "id": "F346",
+   "g": "G25",
+   "ar": "F1 لفتح المساعدة",
+   "en": "F1 for help",
+   "t": {
+    "k": "key",
+    "combo": "f1",
+    "exp": "help"
+   }
+  },
+  {
+   "id": "F347",
+   "g": "G26",
+   "ar": "تبويبات المكتبة (عناصر/طبقات/قوالب/وسائط)",
+   "en": "Library tabs (elements/layers/templates/media)",
+   "t": {
+    "k": "custom",
+    "name": "left-tabs"
+   }
+  },
+  {
+   "id": "F348",
+   "g": "G26",
+   "ar": "تبويبات اللوحة (تنسيق/تخطيط/صفحة/فحص)",
+   "en": "Panel tabs (style/layout/page/checks)",
+   "t": {
+    "k": "custom",
+    "name": "right-tabs"
+   }
+  },
+  {
+   "id": "F349",
+   "g": "G26",
+   "ar": "بحث في العناصر",
+   "en": "Search the element library",
+   "t": {
+    "k": "custom",
+    "name": "palette-search"
+   }
+  },
+  {
+   "id": "F350",
+   "g": "G26",
+   "ar": "رسالة عند عدم وجود نتيجة",
+   "en": "Message when the search finds nothing",
+   "t": {
+    "k": "custom",
+    "name": "palette-noresult"
+   }
+  },
+  {
+   "id": "F351",
+   "g": "G26",
+   "ar": "طي لوحة المكتبة",
+   "en": "Collapse the library panel",
+   "t": {
+    "k": "cmd",
+    "id": "toggle-left",
+    "exp": "left"
+   }
+  },
+  {
+   "id": "F352",
+   "g": "G26",
+   "ar": "طي لوحة الخصائص",
+   "en": "Collapse the properties panel",
+   "t": {
+    "k": "cmd",
+    "id": "toggle-right",
+    "exp": "right"
+   }
+  },
+  {
+   "id": "F353",
+   "g": "G26",
+   "ar": "قائمة سياق بالزر الأيمن",
+   "en": "Right-click context menu",
+   "t": {
+    "k": "custom",
+    "name": "context-menu"
+   }
+  },
+  {
+   "id": "F354",
+   "g": "G26",
+   "ar": "أوامر من قائمة السياق",
+   "en": "Commands from the context menu",
+   "t": {
+    "k": "custom",
+    "name": "context-action"
+   }
+  },
+  {
+   "id": "F355",
+   "g": "G26",
+   "ar": "رسائل تأكيد قصيرة (Toast)",
+   "en": "Short confirmation toasts",
+   "t": {
+    "k": "custom",
+    "name": "toast"
+   }
+  },
+  {
+   "id": "F356",
+   "g": "G26",
+   "ar": "إغلاق النوافذ بمفتاح Escape",
+   "en": "Close dialogs with Escape",
+   "t": {
+    "k": "custom",
+    "name": "modal-escape"
+   }
+  },
+  {
+   "id": "F357",
+   "g": "G26",
+   "ar": "إغلاق النافذة بالنقر خارجها",
+   "en": "Close a dialog by clicking outside",
+   "t": {
+    "k": "custom",
+    "name": "modal-outside"
+   }
+  },
+  {
+   "id": "F358",
+   "g": "G26",
+   "ar": "وضع محرر فاتح وداكن",
+   "en": "Light and dark editor themes",
+   "t": {
+    "k": "cmd",
+    "id": "toggle-editor-theme",
+    "exp": "theme"
+   }
+  },
+  {
+   "id": "F359",
+   "g": "G26",
+   "ar": "طي أقسام لوحة الخصائص",
+   "en": "Collapse property sections",
+   "t": {
+    "k": "custom",
+    "name": "panel-sections"
+   }
+  },
+  {
+   "id": "F360",
+   "g": "G26",
+   "ar": "شريط الحالة يوضح التحديد والعدد والنقطة",
+   "en": "Status bar shows selection, count and breakpoint",
+   "t": {
+    "k": "custom",
+    "name": "status-bar"
+   }
+  },
+  {
+   "id": "F361",
+   "g": "G27",
+   "ar": "لوحة وسائط فارغة مع تلميح",
+   "en": "Empty media pane with a hint",
+   "t": {
+    "k": "custom",
+    "name": "assets-empty"
+   }
+  },
+  {
+   "id": "F362",
+   "g": "G27",
+   "ar": "زر رفع صورة",
+   "en": "Upload button",
+   "t": {
+    "k": "custom",
+    "name": "assets-upload-btn"
+   }
+  },
+  {
+   "id": "F363",
+   "g": "G27",
+   "ar": "إضافة صورة برابط من اللوحة",
+   "en": "Add an image by URL from the pane",
+   "t": {
+    "k": "custom",
+    "name": "assets-url-btn"
+   }
+  },
+  {
+   "id": "F364",
+   "g": "G27",
+   "ar": "مصغّرة لكل وسيط",
+   "en": "Thumbnail per asset",
+   "t": {
+    "k": "custom",
+    "name": "assets-thumb"
+   }
+  },
+  {
+   "id": "F365",
+   "g": "G27",
+   "ar": "اسم الوسيط يظهر تحت المصغّرة",
+   "en": "Asset name under the thumbnail",
+   "t": {
+    "k": "custom",
+    "name": "assets-name"
+   }
+  },
+  {
+   "id": "F366",
+   "g": "G27",
+   "ar": "زر استخدام يضع الوسيط في العنصر المحدد",
+   "en": "Use button puts the asset on the selected element",
+   "t": {
+    "k": "custom",
+    "name": "asset-use"
+   }
+  },
+  {
+   "id": "F367",
+   "g": "G27",
+   "ar": "حذف وسيط",
+   "en": "Delete an asset",
+   "t": {
+    "k": "custom",
+    "name": "asset-delete"
+   }
+  },
+  {
+   "id": "F368",
+   "g": "G27",
+   "ar": "الوسيط يُخزّن كمرجع asset داخل المشروع",
+   "en": "Assets are stored as asset references",
+   "t": {
+    "k": "custom",
+    "name": "asset-ref"
+   }
+  },
+  {
+   "id": "F369",
+   "g": "G27",
+   "ar": "الصورة تُضمّن في الملف المصدّر",
+   "en": "The image is embedded in the exported file",
+   "t": {
+    "k": "custom",
+    "name": "asset-export-embed"
+   }
+  },
+  {
+   "id": "F370",
+   "g": "G27",
+   "ar": "عدّاد أحجام الوسائط",
+   "en": "Media size accounting",
+   "t": {
+    "k": "custom",
+    "name": "asset-size"
+   }
+  },
+  {
+   "id": "F371",
+   "g": "G28",
+   "ar": "عنوان الصفحة",
+   "en": "Page title",
+   "t": {
+    "k": "custom",
+    "name": "meta-title-field"
+   }
+  },
+  {
+   "id": "F372",
+   "g": "G28",
+   "ar": "وصف الصفحة",
+   "en": "Meta description",
+   "t": {
+    "k": "custom",
+    "name": "meta-desc-field"
+   }
+  },
+  {
+   "id": "F373",
+   "g": "G28",
+   "ar": "عدّاد أحرف للعنوان والوصف",
+   "en": "Character counter for title and description",
+   "t": {
+    "k": "custom",
+    "name": "meta-counter"
+   }
+  },
+  {
+   "id": "F374",
+   "g": "G28",
+   "ar": "الرابط الأساسي (canonical)",
+   "en": "Canonical URL",
+   "t": {
+    "k": "custom",
+    "name": "meta-canonical"
+   }
+  },
+  {
+   "id": "F375",
+   "g": "G28",
+   "ar": "توجيه الأرشفة (robots)",
+   "en": "Robots directive",
+   "t": {
+    "k": "custom",
+    "name": "meta-robots"
+   }
+  },
+  {
+   "id": "F376",
+   "g": "G28",
+   "ar": "صورة المشاركة الاجتماعية",
+   "en": "Social share image",
+   "t": {
+    "k": "custom",
+    "name": "meta-og"
+   }
+  },
+  {
+   "id": "F377",
+   "g": "G28",
+   "ar": "أيقونة الموقع",
+   "en": "Site favicon",
+   "t": {
+    "k": "custom",
+    "name": "meta-favicon"
+   }
+  },
+  {
+   "id": "F378",
+   "g": "G28",
+   "ar": "عنوان الصفحة يظهر في التصدير",
+   "en": "Title appears in the export",
+   "t": {
+    "k": "custom",
+    "name": "export-title"
+   }
+  },
+  {
+   "id": "F379",
+   "g": "G28",
+   "ar": "الوصف يظهر في التصدير",
+   "en": "Description appears in the export",
+   "t": {
+    "k": "custom",
+    "name": "export-description"
+   }
+  },
+  {
+   "id": "F380",
+   "g": "G28",
+   "ar": "وسوم Open Graph في التصدير",
+   "en": "Open Graph tags in the export",
+   "t": {
+    "k": "custom",
+    "name": "export-og"
+   }
+  },
+  {
+   "id": "F381",
+   "g": "G29",
+   "ar": "هيرو في الوسط",
+   "en": "Centred hero",
+   "t": {
+    "k": "block",
+    "id": "hero-center"
+   }
+  },
+  {
+   "id": "F382",
+   "g": "G29",
+   "ar": "هيرو مقسوم بصورة",
+   "en": "Split hero with an image",
+   "t": {
+    "k": "block",
+    "id": "hero-split"
+   }
+  },
+  {
+   "id": "F383",
+   "g": "G29",
+   "ar": "ثلاث مميزات",
+   "en": "Three features",
+   "t": {
+    "k": "block",
+    "id": "features-3"
+   }
+  },
+  {
+   "id": "F384",
+   "g": "G29",
+   "ar": "ميزتان بالصور",
+   "en": "Two features with images",
+   "t": {
+    "k": "block",
+    "id": "features-2"
+   }
+  },
+  {
+   "id": "F385",
+   "g": "G29",
+   "ar": "دعوة للتواصل",
+   "en": "Call to action",
+   "t": {
+    "k": "block",
+    "id": "cta"
+   }
+  },
+  {
+   "id": "F386",
+   "g": "G29",
+   "ar": "بطاقات أسعار",
+   "en": "Pricing cards",
+   "t": {
+    "k": "block",
+    "id": "pricing"
+   }
+  },
+  {
+   "id": "F387",
+   "g": "G29",
+   "ar": "آراء عملاء",
+   "en": "Testimonials",
+   "t": {
+    "k": "block",
+    "id": "testimonial"
+   }
+  },
+  {
+   "id": "F388",
+   "g": "G29",
+   "ar": "صف أرقام",
+   "en": "Stats row",
+   "t": {
+    "k": "block",
+    "id": "stats"
+   }
+  },
+  {
+   "id": "F389",
+   "g": "G29",
+   "ar": "فريق العمل",
+   "en": "Team",
+   "t": {
+    "k": "block",
+    "id": "team"
+   }
+  },
+  {
+   "id": "F390",
+   "g": "G29",
+   "ar": "أسئلة متكررة",
+   "en": "FAQ",
+   "t": {
+    "k": "block",
+    "id": "faq-block"
+   }
+  },
+  {
+   "id": "F391",
+   "g": "G29",
+   "ar": "نموذج تواصل",
+   "en": "Contact form",
+   "t": {
+    "k": "block",
+    "id": "contact-form"
+   }
+  },
+  {
+   "id": "F392",
+   "g": "G29",
+   "ar": "معرض صور",
+   "en": "Gallery",
+   "t": {
+    "k": "block",
+    "id": "gallery"
+   }
+  },
+  {
+   "id": "F393",
+   "g": "G29",
+   "ar": "تذييل كامل",
+   "en": "Full footer",
+   "t": {
+    "k": "block",
+    "id": "footer-block"
+   }
+  },
+  {
+   "id": "F394",
+   "g": "G29",
+   "ar": "مقدمة مقال",
+   "en": "Article intro",
+   "t": {
+    "k": "block",
+    "id": "article-block"
+   }
+  },
+  {
+   "id": "F395",
+   "g": "G30",
+   "ar": "نموذج",
+   "en": "Form container",
+   "t": {
+    "k": "palette",
+    "type": "form",
+    "sel": ".eb-form"
+   }
+  },
+  {
+   "id": "F396",
+   "g": "G30",
+   "ar": "حقل إدخال",
+   "en": "Input field",
+   "t": {
+    "k": "palette",
+    "type": "input",
+    "sel": ".eb-field"
+   }
+  },
+  {
+   "id": "F397",
+   "g": "G30",
+   "ar": "منطقة نص",
+   "en": "Textarea",
+   "t": {
+    "k": "palette",
+    "type": "textarea",
+    "sel": ".eb-field"
+   }
+  },
+  {
+   "id": "F398",
+   "g": "G30",
+   "ar": "قائمة اختيار",
+   "en": "Select field",
+   "t": {
+    "k": "palette",
+    "type": "select",
+    "sel": ".eb-field"
+   }
+  },
+  {
+   "id": "F399",
+   "g": "G30",
+   "ar": "مربع اختيار",
+   "en": "Checkbox",
+   "t": {
+    "k": "palette",
+    "type": "checkbox",
+    "sel": ".eb-check"
+   }
+  },
+  {
+   "id": "F400",
+   "g": "G30",
+   "ar": "مجموعة أزرار اختيار",
+   "en": "Radio group",
+   "t": {
+    "k": "palette",
+    "type": "radiogroup",
+    "sel": ".eb-radio-group"
+   }
+  },
+  {
+   "id": "F401",
+   "g": "G30",
+   "ar": "زر إرسال",
+   "en": "Submit button",
+   "t": {
+    "k": "palette",
+    "type": "submit",
+    "sel": ".eb-btn"
+   }
+  },
+  {
+   "id": "F402",
+   "g": "G30",
+   "ar": "حقل مصيدة السبام",
+   "en": "Spam honeypot field",
+   "t": {
+    "k": "palette",
+    "type": "honeypot",
+    "sel": ".eb-honeypot"
+   }
+  },
+  {
+   "id": "F403",
+   "g": "G30",
+   "ar": "أنواع الحقول (بريد/هاتف/تاريخ/رقم)",
+   "en": "Field types (email/phone/date/number)",
+   "t": {
+    "k": "prop",
+    "type": "input",
+    "key": "type",
+    "val": "email",
+    "sel": ".eb-input",
+    "text": ""
+   }
+  },
+  {
+   "id": "F404",
+   "g": "G30",
+   "ar": "حقل مطلوب",
+   "en": "Required field",
+   "t": {
+    "k": "prop",
+    "type": "input",
+    "key": "required",
+    "val": true,
+    "sel": ".eb-input",
+    "text": ""
+   }
+  },
+  {
+   "id": "F405",
+   "g": "G30",
+   "ar": "رابط إرسال النموذج",
+   "en": "Form action URL",
+   "t": {
+    "k": "prop",
+    "type": "form",
+    "key": "action",
+    "val": "https://formspree.io/f/x",
+    "sel": ".eb-form",
+    "text": ""
+   }
+  },
+  {
+   "id": "F406",
+   "g": "G30",
+   "ar": "اسم الحقل يظهر في الإرسال",
+   "en": "Field name is sent with the form",
+   "t": {
+    "k": "prop",
+    "type": "input",
+    "key": "name",
+    "val": "fullname",
+    "sel": ".eb-input",
+    "text": ""
+   }
+  },
+  {
+   "id": "F407",
+   "g": "G30",
+   "ar": "نص توضيحي داخل الحقل",
+   "en": "Placeholder text inside a field",
+   "t": {
+    "k": "prop",
+    "type": "input",
+    "key": "placeholder",
+    "val": "اكتب هنا",
+    "sel": ".eb-input",
+    "text": ""
+   }
+  },
+  {
+   "id": "F408",
+   "g": "G31",
+   "ar": "الأكورديون يفتح ويغلق",
+   "en": "Accordion opens and closes",
+   "t": {
+    "k": "custom",
+    "name": "export-accordion"
+   }
+  },
+  {
+   "id": "F409",
+   "g": "G31",
+   "ar": "التبويبات تتبدّل",
+   "en": "Tabs switch",
+   "t": {
+    "k": "custom",
+    "name": "export-tabs"
+   }
+  },
+  {
+   "id": "F410",
+   "g": "G31",
+   "ar": "النافذة المنبثقة تفتح وتغلق",
+   "en": "Modal opens and closes",
+   "t": {
+    "k": "custom",
+    "name": "export-modal"
+   }
+  },
+  {
+   "id": "F411",
+   "g": "G31",
+   "ar": "قائمة الموبايل تفتح",
+   "en": "Mobile menu opens",
+   "t": {
+    "k": "custom",
+    "name": "export-nav-toggle"
+   }
+  },
+  {
+   "id": "F412",
+   "g": "G31",
+   "ar": "العدّاد التنازلي يعمل",
+   "en": "Countdown runs",
+   "t": {
+    "k": "custom",
+    "name": "export-countdown"
+   }
+  },
+  {
+   "id": "F413",
+   "g": "G31",
+   "ar": "النموذج يمنع الإرسال الفارغ",
+   "en": "The form blocks an empty submit",
+   "t": {
+    "k": "custom",
+    "name": "export-required"
+   }
+  },
+  {
+   "id": "F414",
+   "g": "G31",
+   "ar": "روابط واتساب تفتح المحادثة",
+   "en": "WhatsApp links open the chat",
+   "t": {
+    "k": "custom",
+    "name": "export-whatsapp"
+   }
+  },
+  {
+   "id": "F415",
+   "g": "G31",
+   "ar": "الصفحة تعمل بدون أي مكتبة خارجية",
+   "en": "The page runs with no external library",
+   "t": {
+    "k": "custom",
+    "name": "export-standalone"
+   }
+  },
+  {
+   "id": "F416",
+   "g": "G32",
+   "ar": "نافذة كود الصفحة",
+   "en": "Page code dialog",
+   "t": {
+    "k": "cmd",
+    "id": "show-code",
+    "exp": "code"
+   }
+  },
+  {
+   "id": "F417",
+   "g": "G32",
+   "ar": "تبويب HTML",
+   "en": "HTML tab",
+   "t": {
+    "k": "custom",
+    "name": "code-html"
+   }
+  },
+  {
+   "id": "F418",
+   "g": "G32",
+   "ar": "تبويب CSS",
+   "en": "CSS tab",
+   "t": {
+    "k": "custom",
+    "name": "code-css"
+   }
+  },
+  {
+   "id": "F419",
+   "g": "G32",
+   "ar": "نسخ الكود للحافظة",
+   "en": "Copy the code to the clipboard",
+   "t": {
+    "k": "custom",
+    "name": "code-copy"
+   }
+  },
+  {
+   "id": "F420",
+   "g": "G32",
+   "ar": "تنزيل الملف من النافذة",
+   "en": "Download the file from the dialog",
+   "t": {
+    "k": "custom",
+    "name": "code-download"
+   }
+  },
+  {
+   "id": "F421",
+   "g": "G32",
+   "ar": "خيار الكود المنسّق",
+   "en": "Formatted-code option",
+   "t": {
+    "k": "custom",
+    "name": "export-pretty"
+   }
+  },
+  {
+   "id": "F422",
+   "g": "G32",
+   "ar": "خيار سكربت التفاعل",
+   "en": "Interaction-script option",
+   "t": {
+    "k": "custom",
+    "name": "export-no-runtime"
+   }
+  },
+  {
+   "id": "F423",
+   "g": "G32",
+   "ar": "خيار روابط الخطوط",
+   "en": "Font-links option",
+   "t": {
+    "k": "custom",
+    "name": "export-fonts"
+   }
+  },
+  {
+   "id": "F424",
+   "g": "G32",
+   "ar": "معرّف العنصر ونوعه في لوحة الخصائص",
+   "en": "Element id and type in the properties panel",
+   "t": {
+    "k": "custom",
+    "name": "node-id"
+   }
+  },
+  {
+   "id": "F425",
+   "g": "G32",
+   "ar": "تسمية الطبقة (F2)",
+   "en": "Rename a layer (F2)",
+   "t": {
+    "k": "custom",
+    "name": "layer-name"
+   }
+  },
+  {
+   "id": "F426",
+   "g": "G33",
+   "ar": "تبويب الفحص يعرض المشاكل",
+   "en": "Checks tab lists issues",
+   "t": {
+    "k": "cmd",
+    "id": "run-checks",
+    "exp": "checks-tab"
+   }
+  },
+  {
+   "id": "F427",
+   "g": "G33",
+   "ar": "ملخص عدد المشاكل",
+   "en": "Issue count summary",
+   "t": {
+    "k": "custom",
+    "name": "checks-summary"
+   }
+  },
+  {
+   "id": "F428",
+   "g": "G33",
+   "ar": "فحص الروابط بدون وجهة",
+   "en": "Links without a destination",
+   "t": {
+    "k": "check",
+    "id": "link-invalid",
+    "setup": "bad-link"
+   }
+  },
+  {
+   "id": "F429",
+   "g": "G33",
+   "ar": "فحص عنوان الصفحة",
+   "en": "Page title check",
+   "t": {
+    "k": "check",
+    "id": "meta-title",
+    "setup": "no-meta"
+   }
+  },
+  {
+   "id": "F430",
+   "g": "G33",
+   "ar": "فحص وصف الصفحة",
+   "en": "Meta description check",
+   "t": {
+    "k": "check",
+    "id": "meta-desc",
+    "setup": "no-meta"
+   }
+  },
+  {
+   "id": "F431",
+   "g": "G33",
+   "ar": "فحص الصفحة الفارغة",
+   "en": "Empty page check",
+   "t": {
+    "k": "check",
+    "id": "empty-page",
+    "setup": "empty-page"
+   }
+  },
+  {
+   "id": "F432",
+   "g": "G33",
+   "ar": "فحص النماذج بدون زر إرسال",
+   "en": "Form without a submit button",
+   "t": {
+    "k": "check",
+    "id": "form-submit",
+    "setup": "form-no-submit"
+   }
+  },
+  {
+   "id": "F433",
+   "g": "G33",
+   "ar": "فحص العناصر المخفية",
+   "en": "Hidden elements check",
+   "t": {
+    "k": "check",
+    "id": "hidden-nodes",
+    "setup": "hidden-node"
+   }
+  },
+  {
+   "id": "F434",
+   "g": "G33",
+   "ar": "فحص حجم المشروع",
+   "en": "Project weight check",
+   "t": {
+    "k": "custom",
+    "name": "checks-weight"
+   }
+  },
+  {
+   "id": "F435",
+   "g": "G33",
+   "ar": "إعادة تشغيل الفحص",
+   "en": "Re-run the checks",
+   "t": {
+    "k": "custom",
+    "name": "checks-rerun"
+   }
+  },
+  {
+   "id": "F436",
+   "g": "G34",
+   "ar": "رفض ملف مشروع غير صالح",
+   "en": "Reject an invalid project file",
+   "t": {
+    "k": "custom",
+    "name": "import-invalid"
+   }
+  },
+  {
+   "id": "F437",
+   "g": "G34",
+   "ar": "رسالة واضحة عند امتلاء التخزين",
+   "en": "Clear message when storage is full",
+   "t": {
+    "k": "custom",
+    "name": "storage-full"
+   }
+  },
+  {
+   "id": "F438",
+   "g": "G34",
+   "ar": "العنصر المقفل لا يُعدّل",
+   "en": "A locked element cannot be edited",
+   "t": {
+    "k": "custom",
+    "name": "lock-guard"
+   }
+  },
+  {
+   "id": "F439",
+   "g": "G34",
+   "ar": "حماية آخر صفحة من الحذف",
+   "en": "Protect the last page from deletion",
+   "t": {
+    "k": "custom",
+    "name": "last-page-guard"
+   }
+  },
+  {
+   "id": "F440",
+   "g": "G34",
+   "ar": "التراجع على سجل فارغ لا يفعل شيئًا",
+   "en": "Undo on an empty stack does nothing",
+   "t": {
+    "k": "custom",
+    "name": "undo-empty"
+   }
+  },
+  {
+   "id": "F441",
+   "g": "G34",
+   "ar": "اللصق بدون نسخ لا يفعل شيئًا",
+   "en": "Paste with nothing copied does nothing",
+   "t": {
+    "k": "custom",
+    "name": "paste-empty"
+   }
+  },
+  {
+   "id": "F442",
+   "g": "G34",
+   "ar": "التحرير على عنصر غير نصي مرفوض",
+   "en": "Editing a non-text element is refused",
+   "t": {
+    "k": "custom",
+    "name": "edit-non-text"
+   }
+  },
+  {
+   "id": "F443",
+   "g": "G34",
+   "ar": "حد أدنى لحجم العنصر عند السحب",
+   "en": "Minimum element size while resizing",
+   "t": {
+    "k": "custom",
+    "name": "resize-min"
+   }
+  },
+  {
+   "id": "F444",
+   "g": "G34",
+   "ar": "تقريب القيم الرقمية داخل الحدود",
+   "en": "Numeric values are clamped to their range",
+   "t": {
+    "k": "custom",
+    "name": "clamp-number"
+   }
+  },
+  {
+   "id": "F445",
+   "g": "G35",
+   "ar": "نافذة مساعدة بخطوات الاستخدام",
+   "en": "Help dialog with the steps",
+   "t": {
+    "k": "custom",
+    "name": "help-content"
+   }
+  },
+  {
+   "id": "F446",
+   "g": "G35",
+   "ar": "نافذة الاختصارات",
+   "en": "Shortcuts dialog",
+   "t": {
+    "k": "custom",
+    "name": "shortcuts-dialog"
+   }
+  },
+  {
+   "id": "F447",
+   "g": "G35",
+   "ar": "شرح لحدود البناء في المتصفح",
+   "en": "An explanation of browser-only limits",
+   "t": {
+    "k": "custom",
+    "name": "help-limits"
+   }
+  },
+  {
+   "id": "F448",
+   "g": "G35",
+   "ar": "تلميح السحب على كل عنصر في المكتبة",
+   "en": "Drag hint on every library item",
+   "t": {
+    "k": "custom",
+    "name": "palette-hint"
+   }
+  },
+  {
+   "id": "F449",
+   "g": "G35",
+   "ar": "تلميح عند عدم تحديد عنصر",
+   "en": "Hint when nothing is selected",
+   "t": {
+    "k": "custom",
+    "name": "no-selection-hint"
+   }
+  },
+  {
+   "id": "F450",
+   "g": "G35",
+   "ar": "قسم الهوية متاح بدون تحديد",
+   "en": "Theme section available with nothing selected",
+   "t": {
+    "k": "custom",
+    "name": "theme-quick"
+   }
+  },
+  {
+   "id": "F451",
+   "g": "G35",
+   "ar": "لوحة القوالب كبداية سريعة",
+   "en": "Template pane as a quick start",
+   "t": {
+    "k": "custom",
+    "name": "templates-start"
+   }
+  },
+  {
+   "id": "F452",
+   "g": "G35",
+   "ar": "عنوان تبويب المتصفح يحمل اسم المنتج",
+   "en": "Browser tab title carries the product name",
+   "t": {
+    "k": "custom",
+    "name": "title-tag"
+   }
+  }
+ ]
+}

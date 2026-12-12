@@ -1,0 +1,169 @@
+{
+ "base": "http://localhost:8899/",
+ "ranAt": "2026-12-12T21:51:32.246Z",
+ "total": 16,
+ "passed": 15,
+ "failed": 1,
+ "results": [
+  {
+   "id": "F001",
+   "g": "G01",
+   "ar": "مشروع جديد من نافذة منبثقة",
+   "en": "New project from a dialog",
+   "ok": true,
+   "note": "cmd=new-project",
+   "ms": 2545,
+   "pageError": "console: Failed to load resource: net::ERR_FAILED"
+  },
+  {
+   "id": "F002",
+   "g": "G01",
+   "ar": "فتح مشروع محفوظ",
+   "en": "Open a saved project",
+   "ok": true,
+   "note": "cmd=open-project",
+   "ms": 168,
+   "pageError": null
+  },
+  {
+   "id": "F003",
+   "g": "G01",
+   "ar": "حفظ المشروع في متصفحك",
+   "en": "Save the project in the browser",
+   "ok": true,
+   "note": "cmd=save",
+   "ms": 142,
+   "pageError": null
+  },
+  {
+   "id": "F004",
+   "g": "G01",
+   "ar": "حفظ تلقائي بعد كل تعديل",
+   "en": "Autosave after every edit",
+   "ok": true,
+   "note": "custom=autosave",
+   "ms": 2210,
+   "pageError": null
+  },
+  {
+   "id": "F005",
+   "g": "G01",
+   "ar": "تنزيل ملف المشروع بصيغة JSON",
+   "en": "Download the project as JSON",
+   "ok": true,
+   "note": "cmd=export-json",
+   "ms": 142,
+   "pageError": null
+  },
+  {
+   "id": "F006",
+   "g": "G01",
+   "ar": "استيراد ملف مشروع",
+   "en": "Import a project file",
+   "ok": true,
+   "note": "cmd=import-json",
+   "ms": 188,
+   "pageError": null
+  },
+  {
+   "id": "F007",
+   "g": "G01",
+   "ar": "تغيير اسم المشروع",
+   "en": "Rename the project",
+   "ok": true,
+   "note": "set=ok value=مشروع اختبار",
+   "ms": 530,
+   "pageError": null
+  },
+  {
+   "id": "F008",
+   "g": "G01",
+   "ar": "إحصاءات المشروع (صفحات، عناصر، صور، كلمات، حجم)",
+   "en": "Project stats (pages, elements, images, words, size)",
+   "ok": true,
+   "note": "custom=stats",
+   "ms": 654,
+   "pageError": null
+  },
+  {
+   "id": "F009",
+   "g": "G01",
+   "ar": "لقطة كاملة من المشروع",
+   "en": "Take a full project snapshot",
+   "ok": true,
+   "note": "cmd=snapshot",
+   "ms": 218,
+   "pageError": null
+  },
+  {
+   "id": "F010",
+   "g": "G01",
+   "ar": "استعادة لقطة سابقة",
+   "en": "Restore an earlier snapshot",
+   "ok": true,
+   "note": "custom=restore-snapshot",
+   "ms": 453,
+   "pageError": null
+  },
+  {
+   "id": "F011",
+   "g": "G01",
+   "ar": "إضافة صفحة جديدة",
+   "en": "Add a new page",
+   "ok": true,
+   "note": "cmd=add-page",
+   "ms": 210,
+   "pageError": null
+  },
+  {
+   "id": "F012",
+   "g": "G01",
+   "ar": "التبديل بين الصفحات",
+   "en": "Switch between pages",
+   "ok": true,
+   "note": "custom=switch-page",
+   "ms": 195,
+   "pageError": null
+  },
+  {
+   "id": "F013",
+   "g": "G01",
+   "ar": "تسمية الصفحة ورابطها",
+   "en": "Rename a page and its slug",
+   "ok": true,
+   "note": "cmd=rename-page",
+   "ms": 128,
+   "pageError": null
+  },
+  {
+   "id": "F014",
+   "g": "G01",
+   "ar": "حذف صفحة مع حماية الأخيرة",
+   "en": "Delete a page, guarding the last one",
+   "ok": false,
+   "note": "cmd=delete-page",
+   "ms": 143,
+   "pageError": null
+  },
+  {
+   "id": "F015",
+   "g": "G01",
+   "ar": "لغة المشروع عربي أو إنجليزي",
+   "en": "Project language: Arabic or English",
+   "ok": true,
+   "note": "custom=page-lang",
+   "ms": 236,
+   "pageError": null
+  },
+  {
+   "id": "F016",
+   "g": "G01",
+   "ar": "قائمة المشاريع المحفوظة",
+   "en": "List of saved projects",
+   "ok": true,
+   "note": "custom=projects-list",
+   "ms": 327,
+   "pageError": null
+  }
+ ]
+}
