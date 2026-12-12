@@ -2,12 +2,20 @@
 // templates, export, theme, RTL and accessibility.
 import { clickNode, dblclickNode, dropOn, uploadFile, wait, withExportedPage, typeInto } from './custom_helpers.mjs';
 import path from 'path';
+import fs from 'node:fs';
 import { fileURLToPath } from 'url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const FIX = path.join(HERE, 'fixtures');
 const PNG = path.join(FIX, 'tiny.png');
 const BIG = path.join(FIX, 'big.png');
+function ensureBig() {
+  // A 5 MB placeholder is generated at run time so the repository stays small.
+  if (!fs.existsSync(BIG) || fs.statSync(BIG).size < 4 * 1024 * 1024) {
+    fs.writeFileSync(BIG, Buffer.alloc(5 * 1024 * 1024, 7));
+  }
+  return BIG;
+}
 const TXT = path.join(FIX, 'note.txt');
 const PROJECT = path.join(FIX, 'project.json');
 const BAD = path.join(FIX, 'bad.json');
@@ -169,7 +177,7 @@ const B = {
   },
   async 'upload-limit'(ctx) {
     await ctx.ev(() => Ebni.switchLeftPane('assets'));
-    await uploadFile(ctx, BIG);
+    await uploadFile(ctx, ensureBig());
     const toast = await ctx.ev(() => document.getElementById('toast').textContent);
     return ctx.ev(() => Ebni.state.project.assets.length === 0) && toast.indexOf('ميجابايت') >= 0;
   },
